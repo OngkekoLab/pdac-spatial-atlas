@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Conda / virtual environments
+.env
+.venv/
+venv/
+env/
+conda-env/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+*.out
+*.err
+
+# Large spatial / AnnData files
+*.h5ad
+*.h5
+*.loom
+*.rds
+*.RData
+
+# Raw and processed data
+data/raw/
+data/processed/
+raw/
+processed/
+
+# Cell2location trained models
+model/
+models/
+
+# Large generated intermediates
+*.npz
+*.npy
+*.mtx
+*.mtx.gz
+
+# Temporary / scratch files
+tmp/
+temp/
+scratch/
+*.tmp
+
+# Dataset-specific local paths or secrets
+.env.*
+credentials*
+secrets*
+
+# Keep lightweight reference files tracked
+!03_REFERENCE/PDAC_reference_v1/PDAC_reference_v1_signatures.csv
+!03_REFERENCE/PDAC_reference_v1/PDAC_reference_v1_training_genes.txt
+!03_REFERENCE/PDAC_reference_v1/README.md

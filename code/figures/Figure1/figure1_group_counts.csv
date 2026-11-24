@@ -1,0 +1,8 @@
+group,n_spatial_samples,n_known_patients
+Normal,29,23
+CP,3,3
+T2D,8,3
+PanIN,15,1
+IPMN,26,3
+Primary_PDAC,184,98
+Metastasis,52,25

@@ -1,0 +1,9 @@
+comparison,cell_type,n_group1,n_group2,difference_group2_minus_group1,exact_two_sided_permutation_p,directional_agreement_n,directional_agreement_total,leave_one_cohort_out_n,leave_one_cohort_out_total
+Healthy vs CP,Acinar,17,3,-0.257347,0.2,4,4,4,4
+Healthy vs CP,CAF,17,3,0.166093,0.2,4,4,4,4
+Healthy vs CP,Macrophage,17,3,0.08459,0.2,4,4,4,4
+PanIN vs IPMN,Malignant_Epithelial,15,21,0.134805,0.2,6,6,5,5
+PanIN vs IPMN,Macrophage,15,21,-0.044296,0.1,6,6,5,5
+PanIN vs treatment-naive PDAC,Malignant_Epithelial,15,16,0.157599,0.1,6,6,4,4
+IPMN vs treatment-naive PDAC,CAF,21,16,0.117899,0.1,9,9,6,6
+IPMN vs treatment-naive PDAC,Macrophage,21,16,0.068381,0.1,9,9,6,6

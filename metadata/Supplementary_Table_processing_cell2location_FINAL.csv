@@ -1,0 +1,14 @@
+Dataset,Min counts / spot,Min genes / spot,Max mitochondrial %,Min spots / gene,QC exceptions / notes,N cells / location,Detection alpha,Training epochs,Posterior samples,Reference
+Elhossiny,500,250,25,10,Standard shared QC thresholds.,30,20,20000 or 30000,1000,PDAC_reference_v1
+GSE229877,500,250,25,10,Standard shared QC thresholds.,30,20,30000,1000,PDAC_reference_v1
+GSE233293,500,250,25,10,Standard shared QC thresholds.,30,20,30000,1000,PDAC_reference_v1
+GSE254829,500,250,25,10,"GSM8058254: ≥300 counts, ≥200 genes",30,20,2000,1000,PDAC_reference_v1
+GSE264331,500,250,25,10,Standard shared QC thresholds.,18,20,30000,1000,PDAC_reference_v1
+GSE272362,500,250,25,10,IU_PDA_HM6: ≥450 counts,30,20,30000,1000,PDAC_reference_v1
+GSE274103,500,250,Unavailable,10,Mitochondrial percentage unavailable because the released feature set lacked mitochondrial genes required for this QC metric.,30,20,30000,1000,PDAC_reference_v1
+GSE274557,500,250,25,10,Standard shared QC thresholds.,30,20,30000,1000,PDAC_reference_v1
+GSE278687,500,250,25,10,Standard shared QC thresholds.,30,20,30000,1000,PDAC_reference_v1
+GSE282302,500,250,25,10,Standard shared QC thresholds.,18 or 30,20,30000,1000,PDAC_reference_v1
+GSE294669,500,250,25,10,Standard shared QC thresholds.,30,20,30000,1000,PDAC_reference_v1
+GSE327056,500,250,25,10,Standard shared QC thresholds.,30,20,30000,1000,PDAC_reference_v1
+syn61831984,500,250,25,10,Standard shared QC thresholds.,30,20,30000,1000,PDAC_reference_v1
