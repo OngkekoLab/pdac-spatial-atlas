@@ -1,0 +1,25 @@
+cohort,patient,sample_id,band,n_normal,n_panin,normal_before_overlap_exclusion,panin_before_overlap_exclusion,normal_removed_overlap,panin_removed_overlap,eligible
+Bell test,Bell_P01,GSM8058242,1,47,9,47,9,0,0,False
+Bell test,Bell_P01,GSM8058242,2,66,3,66,3,0,0,False
+Bell test,Bell_P01,GSM8058242,3,72,1,72,1,0,0,False
+Bell test,Bell_P02,GSM8058245,1,196,31,242,69,46,38,True
+Bell test,Bell_P02,GSM8058245,2,189,30,232,72,43,42,True
+Bell test,Bell_P02,GSM8058245,3,196,38,233,84,37,46,True
+Bell test,Bell_P03,GSM8058247,1,155,15,167,27,12,12,True
+Bell test,Bell_P03,GSM8058247,2,149,21,163,34,14,13,True
+Bell test,Bell_P03,GSM8058247,3,135,25,149,40,14,15,True
+Bell test,Bell_P04,GSM8058248,1,113,32,138,55,25,23,True
+Bell test,Bell_P04,GSM8058248,2,131,31,163,63,32,32,True
+Bell test,Bell_P04,GSM8058248,3,146,33,174,63,28,30,True
+Elhossiny discovery,Donor_3,Donor_3_SP,1,537,65,562,84,25,19,True
+Elhossiny discovery,Donor_3,Donor_3_SP,2,584,85,612,112,28,27,True
+Elhossiny discovery,Donor_3,Donor_3_SP,3,620,108,649,144,29,36,True
+Elhossiny discovery,Donor_4,Donor_4_SP,1,246,93,282,132,36,39,True
+Elhossiny discovery,Donor_4,Donor_4_SP,2,320,127,373,171,53,44,True
+Elhossiny discovery,Donor_4,Donor_4_SP,3,372,159,413,206,41,47,True
+Elhossiny discovery,Donor_19,Donor_19_SP,1,218,75,269,119,51,44,True
+Elhossiny discovery,Donor_19,Donor_19_SP,2,334,64,377,107,43,43,True
+Elhossiny discovery,Donor_19,Donor_19_SP,3,426,68,455,104,29,36,True
+Elhossiny discovery,Donor_9,Donor_9_SP,1,458,129,506,178,48,49,True
+Elhossiny discovery,Donor_9,Donor_9_SP,2,553,127,603,181,50,54,True
+Elhossiny discovery,Donor_9,Donor_9_SP,3,636,127,687,173,51,46,True

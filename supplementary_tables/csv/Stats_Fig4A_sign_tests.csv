@@ -1,0 +1,46 @@
+metric,population,cohort,n_individuals,lower,higher,ties,n_nonzero,nominal_two_sided_sign_p
+relative,Combined_fibroblast,Bell,4,4,0,0,4,0.125
+relative,Combined_fibroblast,Elhossiny,4,3,1,0,4,0.625
+relative,Combined_fibroblast,Pooled directions,8,7,1,0,8,0.0703125
+relative,Combined_myeloid,Bell,4,4,0,0,4,0.125
+relative,Combined_myeloid,Elhossiny,4,4,0,0,4,0.125
+relative,Combined_myeloid,Pooled directions,8,8,0,0,8,0.0078125
+relative,Endothelial,Bell,4,4,0,0,4,0.125
+relative,Endothelial,Elhossiny,4,4,0,0,4,0.125
+relative,Endothelial,Pooled directions,8,8,0,0,8,0.0078125
+raw,Combined_fibroblast,Bell,4,4,0,0,4,0.125
+raw,Combined_fibroblast,Elhossiny,4,4,0,0,4,0.125
+raw,Combined_fibroblast,Pooled directions,8,8,0,0,8,0.0078125
+raw,Combined_myeloid,Bell,4,4,0,0,4,0.125
+raw,Combined_myeloid,Elhossiny,4,4,0,0,4,0.125
+raw,Combined_myeloid,Pooled directions,8,8,0,0,8,0.0078125
+raw,Endothelial,Bell,4,4,0,0,4,0.125
+raw,Endothelial,Elhossiny,4,4,0,0,4,0.125
+raw,Endothelial,Pooled directions,8,8,0,0,8,0.0078125
+non_ductal_fraction,Combined_fibroblast,Bell,4,4,0,0,4,0.125
+non_ductal_fraction,Combined_fibroblast,Elhossiny,4,3,1,0,4,0.625
+non_ductal_fraction,Combined_fibroblast,Pooled directions,8,7,1,0,8,0.0703125
+non_ductal_fraction,Combined_myeloid,Bell,4,2,2,0,4,1.0
+non_ductal_fraction,Combined_myeloid,Elhossiny,4,3,1,0,4,0.625
+non_ductal_fraction,Combined_myeloid,Pooled directions,8,5,3,0,8,0.7265625
+non_ductal_fraction,Endothelial,Bell,4,2,2,0,4,1.0
+non_ductal_fraction,Endothelial,Elhossiny,4,3,1,0,4,0.625
+non_ductal_fraction,Endothelial,Pooled directions,8,5,3,0,8,0.7265625
+non_epithelial_fraction,Combined_fibroblast,Bell,4,4,0,0,4,0.125
+non_epithelial_fraction,Combined_fibroblast,Elhossiny,4,3,1,0,4,0.625
+non_epithelial_fraction,Combined_fibroblast,Pooled directions,8,7,1,0,8,0.0703125
+non_epithelial_fraction,Combined_myeloid,Bell,4,2,2,0,4,1.0
+non_epithelial_fraction,Combined_myeloid,Elhossiny,4,3,1,0,4,0.625
+non_epithelial_fraction,Combined_myeloid,Pooled directions,8,5,3,0,8,0.7265625
+non_epithelial_fraction,Endothelial,Bell,4,3,1,0,4,0.625
+non_epithelial_fraction,Endothelial,Elhossiny,4,4,0,0,4,0.125
+non_epithelial_fraction,Endothelial,Pooled directions,8,7,1,0,8,0.0703125
+clr12_amalgamated_log2,Combined_fibroblast,Bell,4,4,0,0,4,0.125
+clr12_amalgamated_log2,Combined_fibroblast,Elhossiny,4,3,1,0,4,0.625
+clr12_amalgamated_log2,Combined_fibroblast,Pooled directions,8,7,1,0,8,0.0703125
+clr12_amalgamated_log2,Combined_myeloid,Bell,4,3,1,0,4,0.625
+clr12_amalgamated_log2,Combined_myeloid,Elhossiny,4,4,0,0,4,0.125
+clr12_amalgamated_log2,Combined_myeloid,Pooled directions,8,7,1,0,8,0.0703125
+clr12_amalgamated_log2,Endothelial,Bell,4,4,0,0,4,0.125
+clr12_amalgamated_log2,Endothelial,Elhossiny,4,4,0,0,4,0.125
+clr12_amalgamated_log2,Endothelial,Pooled directions,8,8,0,0,8,0.0078125

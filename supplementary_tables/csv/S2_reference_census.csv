@@ -1,0 +1,15 @@
+cell_type,training_cells,evidence
+Malignant_Epithelial,6221,Recovered 2026-09-01 reference completion conversation; original census file unavailable
+Endothelial,5863,Recovered 2026-09-01 reference completion conversation; original census file unavailable
+Ductal_Normal,5027,Recovered 2026-09-01 reference completion conversation; original census file unavailable
+CAF,4958,Recovered 2026-09-01 reference completion conversation; original census file unavailable
+Fibroblast_PSC,4478,Recovered 2026-09-01 reference completion conversation; original census file unavailable
+Macrophage,4048,Recovered 2026-09-01 reference completion conversation; original census file unavailable
+T_cell,2371,Recovered 2026-09-01 reference completion conversation; original census file unavailable
+Acinar,1620,Recovered 2026-09-01 reference completion conversation; original census file unavailable
+B_cell,1226,Recovered 2026-09-01 reference completion conversation; original census file unavailable
+Endocrine,729,Recovered 2026-09-01 reference completion conversation; original census file unavailable
+Ductal_Metaplastic,588,Recovered 2026-09-01 reference completion conversation; original census file unavailable
+Dendritic,234,Recovered 2026-09-01 reference completion conversation; original census file unavailable
+Monocyte,203,Recovered 2026-09-01 reference completion conversation; original census file unavailable
+Plasma,80,Recovered 2026-09-01 reference completion conversation; original census file unavailable

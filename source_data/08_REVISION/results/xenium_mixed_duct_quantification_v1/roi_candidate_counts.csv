@@ -1,0 +1,13 @@
+rule,region,n_segmented,n_candidate,proportion,candidates_per_geometric_mm2,all_cells_per_geometric_mm2,geometric_area_mm2,verified_tissue_area_mm2
+core_marker_supported,candidate_panin_associated,43,3,0.06976744186046512,150.0,2150.0,0.02,
+core_marker_supported,candidate_normal_like,27,6,0.2222222222222222,300.00000000005696,1350.0000000002565,0.0199999999999962,
+core_cluster_only,candidate_panin_associated,43,4,0.09302325581395349,200.0,2150.0,0.02,
+core_cluster_only,candidate_normal_like,27,8,0.2962962962962963,400.000000000076,1350.0000000002565,0.0199999999999962,
+core_no_mural_flag,candidate_panin_associated,43,1,0.023255813953488372,50.0,2150.0,0.02,
+core_no_mural_flag,candidate_normal_like,27,4,0.14814814814814814,200.000000000038,1350.0000000002565,0.0199999999999962,
+expanded_marker_supported,candidate_panin_associated,43,4,0.09302325581395349,200.0,2150.0,0.02,
+expanded_marker_supported,candidate_normal_like,27,7,0.25925925925925924,350.00000000006645,1350.0000000002565,0.0199999999999962,
+author_highmean,candidate_panin_associated,43,13,0.3023255813953488,650.0,2150.0,0.02,
+author_highmean,candidate_normal_like,27,9,0.3333333333333333,450.0000000000855,1350.0000000002565,0.0199999999999962,
+broad_screen,candidate_panin_associated,43,20,0.46511627906976744,1000.0,2150.0,0.02,
+broad_screen,candidate_normal_like,27,11,0.4074074074074074,550.0000000001045,1350.0000000002565,0.0199999999999962,

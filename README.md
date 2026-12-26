@@ -1,169 +1,85 @@
 # PDAC Spatial Transcriptomics Atlas
 
-Standardized computational workflow for building a multi-dataset pancreatic cancer spatial transcriptomics atlas spanning:
+Analysis resources for the manuscript **An integrated spatial transcriptomic atlas of human pancreatic disease reveals regional cellular differences in pancreatic intraepithelial neoplasia**.
 
-**Normal → PanIN/IPMN → Primary PDAC → Metastasis**
+The atlas harmonizes 13 Visium datasets (317 tissue sections, 187 patient–disease-state or sample-level analysis units) using a fixed 14-population pancreatic single-cell reference. It includes atlas-wide descriptive composition analyses, exploratory paired regional comparisons of PanIN-associated and normal duct regions in eight individuals, compositional sensitivity analyses, histological and transcriptional corroboration, and an illustrative single-duct Xenium comparison.
 
-## Project Workflow
-
-The project is organized into three major stages:
-
-1. **Spatial transcriptomics preprocessing and quality control**
-2. **Cell-type deconvolution using cell2location and PDAC Reference v1**
-3. **Cross-dataset atlas integration and downstream spatial analysis**
-
-Each spatial dataset is processed independently using standardized templates and reviewed before inclusion in the integrated atlas.
-
-## Repository Structure
+## Repository layout
 
 ```text
-PDAC_lab_handoff/
-│
-├── README.md
-│
-├── 01_INSTRUCTIONS/
-├── 02_TEMPLATES/
-├── 03_REFERENCE/
-├── 04_DATASET_WORKSPACES/
-├── 05_SUBMITTED_RESULTS/
-└── 06_ATLAS_INTEGRATION/
+code/
+  preprocessing/         Historical dataset-specific processing
+  deconvolution/         Historical cell2location runs
+  integration_prep/      Historical integration preparation
+  atlas_integration/     Historical atlas construction
+  composition/           Original atlas composition analyses
+  spatial/               Original spatial neighborhood analyses
+  figures/               Original figure code (not the revised manuscript)
+  revision/              Revision analyses and final figure scripts
+  reproduce_manuscript.sh
+docs/
+  REPRODUCIBILITY.md
+metadata/                Original metadata and parameter audit tables
+reference/               Frozen reference and exact training gene list
+source_data/
+  08_REVISION/results/   Archived inputs to revised figure scripts
+  supplementary_inputs/  Archived metadata and supplementary-table inputs
+supplementary_tables/    S1, S2, S3 workbooks and machine-readable CSVs
+pdac_cell2loc_environment.yml
+```
 
+Use the revised scripts in `code/revision/` for the manuscript figures. The archived original scripts are retained to document earlier processing and analytical decisions; they do not necessarily use portable paths or represent the final figure versions.
 
-### 01_INSTRUCTIONS
+## Reproduce the manuscript results from archived inputs
 
-Detailed step-by-step protocols for:
+This lightweight workflow does not refit cell2location or repeat Xenium cell annotation. It regenerates Figures 1–5, their accompanying source tables, and the supplementary-table CSVs from the archived results, and checks the supplementary tables against the released CSVs. Figure 6 additionally requires the original Xenium morphology image.
 
-- preprocessing and QC
-- cell2location deconvolution
-- future atlas integration
+Requirements: Python 3.9 or newer, NumPy, pandas, and Matplotlib. For Figure 6, install tifffile and imagecodecs as well. The historical cell2location environment specification is included separately for context; it is not necessary to install the full deconvolution stack simply to regenerate the figures.
 
-### 02_TEMPLATES
+From the repository root, in an appropriate Python environment:
 
-Shared analysis templates that should be copied and customized for each dataset.
+```bash
+bash code/reproduce_manuscript.sh --outdir ../pdac_reproduced
+```
 
-Includes:
+To also regenerate Figure 6 using the public source morphology data:
 
-- `sample_manifest_template.csv`
-- `deconvolution_config_template.csv`
-- `01_preprocessing_template.py`
-- `02_cell2location_template.py`
-- `02_cell2location_template.sbatch`
-- `preprocessing_environment.yml`
-- `cell2location_environment.yml`
-- `dataset_README_template.md`
+```bash
+bash code/reproduce_manuscript.sh \
+  --outdir ../pdac_reproduced_with_xenium \
+  --xenium-dir /path/to/extracted/PanIN1144
+```
 
-Lab members should modify only the explicitly marked dataset-specific configuration sections unless a dataset genuinely requires a custom workflow.
+The Xenium directory must contain `morphology_focus.ome.tif` and `experiment.xenium` from GSM8273023 (GSE267680). Do not rename the PanIN1144 directory. The script checks its archived ROI membership and fibroblast classification inputs against their recorded hashes and verifies the regional counts before rendering.
 
-### 03_REFERENCE
+See [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) for figure-to-script mapping, archived input layout, and reproducibility scope.
 
-Contains the frozen single-cell reference used for all cell2location analyses:
+## Spatial dataset sources
 
-`PDAC_reference_v1`
+Visium datasets: Elhossiny (source study, Cancer Discovery, DOI: 10.1158/2159-8290.CD-25-2001), GSE229877, GSE233293, GSE254829, GSE264331, GSE272362, GSE274103, GSE274557, GSE278687, GSE282302, GSE294669, GSE327056, and syn61831984. The illustrative Xenium analysis uses GSM8273023 from GSE267680; three sections (GSM8273021–GSM8273023) were included in the annotation workflow.
 
-The shared reference includes:
+Supplementary Table S1 provides the section-level cohort inventory and analysis-unit mappings. Supplementary Table S2 records computational parameters and their evidence status. Supplementary Table S3 contains exploratory statistical summaries and associated individual-level source data.
 
-- `PDAC_reference_v1_signatures.csv`
-- `PDAC_reference_v1_training_genes.txt`
-- reference documentation
+Raw spatial transcriptomics matrices, original morphology images, processed AnnData objects, and fitted deconvolution models are not distributed in this repository. Obtain source data from the original study repositories under their applicable access and redistribution conditions. The repository does not grant permission to redistribute third-party source data.
 
-The reference should not be independently modified or retrained for individual spatial datasets.
+## Frozen reference
 
-### 04_DATASET_WORKSPACES
+`reference/PDAC_reference_v1_signatures.csv` is the fixed matrix used for deconvolution across the atlas, with 12,036 genes and 14 broad cellular populations. `reference/PDAC_reference_v1_training_genes.txt` records the exact gene order.
 
-Working folders for individual public spatial transcriptomics datasets.
+SHA-256 of the signature matrix:
 
-Each dataset should maintain its own:
+```text
+6c565a44cae9a7c37b02ee27fc9816f8a49e3507266785d74e264838af8077b2
+```
 
-- metadata
-- scripts
-- QC results
-- deconvolution results
-- logs
-- analysis notes
+The recorded construction used scOh (Oh et al., Nat Commun, 2023; DOI: 10.1038/s41467-023-40895-6), Peng et al. (Cell Res, 2019; DOI: 10.1038/s41422-019-0195-y), and healthy endocrine cells from Segerstolpe et al. (Cell Metab, 2016; DOI: 10.1016/j.cmet.2016.08.020). The training census and some settings were recovered from retained build records, not independently verified original training logs. The original final label map, full training history, and exact filtering criteria were not recovered. The frozen matrix and training gene list were independently verified. See the reference provenance in Supplementary Table S2.
 
-### 05_SUBMITTED_RESULTS
+## Interpretation and reproducibility scope
 
-Standardized lightweight outputs submitted by analysts after preprocessing and deconvolution.
+Deconvolution values are model-dependent estimates, not direct cell counts or tissue densities. The paired PanIN analyses are exploratory and use individuals rather than spots as replicates. Sign-test P values are nominal and unadjusted for multiplicity; cohort bootstrap intervals with four individuals are descriptive. The Xenium example contains one duct from one individual, with provisional regional identities and unverified tissue area. Exterior-only neighborhood analyses did not consistently retain the original directional differences.
 
-Only reviewed datasets should be promoted for atlas integration.
+The manuscript figures and supplementary CSVs were regenerated on the original analysis environment using the archived inputs, with numerical checks against the archived summaries and all 13 supplementary CSVs. This is verification of archived-results reproduction, not a claim of independent end-to-end reanalysis from raw source data or reference retraining. Original scripts include site-specific HPC paths and may require environment, path, input, and configuration changes before reuse.
 
-### 06_ATLAS_INTEGRATION
+## Citation
 
-Reserved for cross-dataset analyses after preprocessing and deconvolution have been completed and reviewed.
-
-Future analyses may include:
-
-- cell-type composition across disease stages
-- spatial neighborhood analyses
-- tumor–stroma interactions
-- immune organization
-- primary–metastatic comparisons
-- precursor-to-cancer progression
-- survival or clinical validation where appropriate
-
-## Standardized Reference
-
-All spatial deconvolution uses:
-
-**PDAC Reference v1**
-
-The frozen broad reference contains 14 cell populations:
-
-- Acinar
-- B_cell
-- CAF
-- Dendritic
-- Ductal_Metaplastic
-- Ductal_Normal
-- Endocrine
-- Endothelial
-- Fibroblast_PSC
-- Macrophage
-- Malignant_Epithelial
-- Monocyte
-- Plasma
-- T_cell
-
-Using one frozen reference across datasets helps maintain consistent cell-type definitions for downstream comparisons.
-
-## Important Analysis Principles
-
-- Treat each biological spatial slide/sample independently.
-- Preserve patient and tissue metadata whenever available.
-- Review QC rather than accepting default thresholds automatically.
-- Preserve raw counts for cell2location.
-- Do not use exploratory preprocessing clusters as final atlas cell types.
-- Do not use preprocessing HVGs as the cell2location mapping gene set.
-- Do not silently modify shared pipeline functions.
-- Document all dataset-specific exceptions.
-- Do not perform final cross-dataset biological comparisons until datasets have passed standardized preprocessing and deconvolution review.
-
-## Environments
-
-Two environment specifications are provided:
-
-`preprocessing_environment.yml`
-
-for Scanpy/Squidpy preprocessing and QC.
-
-`cell2location_environment.yml`
-
-for cell2location deconvolution.
-
-## Data Availability
-
-Large spatial transcriptomics datasets, processed `.h5ad` files, trained models, and other large intermediate files are not intended to be stored directly in the future GitHub repository.
-
-Public data accession information and reproducible scripts should instead be provided so analyses can be recreated from the original data sources.
-
-## Status
-
-Current workflow:
-
-- [x] Standardized preprocessing workflow
-- [x] Frozen PDAC Reference v1
-- [x] Standardized cell2location workflow
-- [ ] Dataset-level preprocessing completion
-- [ ] Dataset-level deconvolution completion
-- [ ] Cross-dataset atlas integration
-- [ ] Downstream spatial analyses
+Please cite the accompanying manuscript and the original source studies when using this resource. A versioned archive identifier should be added here when the final release is deposited.

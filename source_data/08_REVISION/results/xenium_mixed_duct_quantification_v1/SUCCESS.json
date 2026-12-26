@@ -1,0 +1,16 @@
+{
+  "status": "DESCRIPTIVE_SINGLE_DUCT_GEOMETRIC_AREA_ONLY",
+  "n_ducts": 1,
+  "n_patients": 1,
+  "primary": "core_marker_supported",
+  "annotation_sha256": "f4cf56d57965bc4e67748f1f7169c1419dfd7b0c8962c5e058654a5ffab73e97",
+  "roi_membership_sha256": "f1ab92e51c5bc4c85f2c819471313d3d52cb069540aa7ceb4aad6cac55431ae5",
+  "vertices_sha256": "3c8940f09215dbb701d243cc0ce5870e3140e783ecda617928464d0e92b9c6b9",
+  "limitations": [
+    "Region labels provisional; tissue areas not verified.",
+    "Counts per geometric area are not measured tissue densities.",
+    "Candidate calls are marker-based and not validated cell identity.",
+    "No inferential tests; cells are not independent biological replicates.",
+    "All frozen rules reported regardless of direction."
+  ]
+}
