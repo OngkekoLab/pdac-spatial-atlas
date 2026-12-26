@@ -992,6 +992,19 @@ contrasts = pd.DataFrame(
     contrast_rows
 )
 
+# Bonferroni correction across the 8 prespecified primary spatial tests
+# (4 disease contrasts × 2 spatial metrics)
+valid_p = contrasts["mannwhitney_p"].notna()
+
+contrasts["mannwhitney_p_bonferroni"] = np.nan
+contrasts.loc[
+    valid_p,
+    "mannwhitney_p_bonferroni"
+] = np.minimum(
+    contrasts.loc[valid_p, "mannwhitney_p"] * 8,
+    1.0
+)
+
 dataset_pairs = pd.DataFrame(
     pair_rows
 )
@@ -1084,6 +1097,7 @@ show_cols = [
     "group2_median_log2",
     "delta_median_group2_minus_group1",
     "mannwhitney_p",
+    "mannwhitney_p_bonferroni",
     "dataset_pair_direction_agreement",
     "loo_same_direction_n",
     "loo_evaluable_n",
