@@ -1,0 +1,19 @@
+item,value,evidence
+Final signature genes,12036,Verified frozen CSV
+Final reference cell types,14,Verified frozen CSV
+Training gene order,Exact match,Verified training gene list
+Signature SHA-256,6c565a44cae9a7c37b02ee27fc9816f8a49e3507266785d74e264838af8077b2,Verified frozen CSV
+Training cells,37646,Recovered user training/export record 2026-09-01
+Reference batches,61,Recovered user training/export record 2026-09-01
+Source inputs,scOh; raw Peng; healthy Segerstolpe endocrine,Recovered user reference-build record 2026-09-01
+Candidate genes,16314,Recovered user gene-filter record 2026-09-01
+Passed expression filter,12082,Recovered user gene-filter record 2026-09-01
+Source-biased genes removed,46,Recovered user gene-filter record 2026-09-01
+Final reference regression max epochs,250,Earlier assistant summary of completed 2026-09-01 run; original log unavailable
+Batch size,2500,Earlier assistant summary of completed 2026-09-01 run; original log unavailable
+Learning rate,0.002,Earlier assistant summary of completed 2026-09-01 run; original log unavailable
+Train size,1,Earlier assistant summary of completed 2026-09-01 run; original log unavailable
+Reference regression posterior samples,1000,Recovered user posterior export record 2026-09-01
+Batch variable,reference_batch,Reference build workflow; final setup record unavailable
+Final model history,Unavailable,Original training log not recovered
+Exact filtering thresholds / final label map,Unavailable,Original final construction records not recovered

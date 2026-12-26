@@ -1,0 +1,353 @@
+scenario,contrast,source_cohort,cell_type,n_group1,n_group2,known_group1,known_group2,mean_delta_pp,n_matched,paired_mean_delta_pp,note
+original,panin_vs_pdac_strict_naive,GSE294669,Acinar,1,4,1,4,-4.322069679740527,1,9.233707131873121,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_strict_naive,GSE294669,B_cell,1,4,1,4,-6.203160605728264,1,-7.41914510190072,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_strict_naive,GSE294669,CAF,1,4,1,4,-7.360746192904538,1,0.3031385335448,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_strict_naive,GSE294669,Dendritic,1,4,1,4,0.02247180685940233,1,-0.67776588114775,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_strict_naive,GSE294669,Ductal_Metaplastic,1,4,1,4,-0.5636904154487223,1,-0.9773648250676898,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_strict_naive,GSE294669,Ductal_Normal,1,4,1,4,1.312942253894113,1,2.58153963214386,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_strict_naive,GSE294669,Endocrine,1,4,1,4,0.17917819334746266,1,-0.5301575104337,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_strict_naive,GSE294669,Endothelial,1,4,1,4,0.009503102454877163,1,0.11175172170969985,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_strict_naive,GSE294669,Fibroblast_PSC,1,4,1,4,0.5682801190969172,1,-0.4588428135323501,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_strict_naive,GSE294669,Macrophage,1,4,1,4,-0.9192620690988875,1,-0.16500760329521968,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_strict_naive,GSE294669,Malignant_Epithelial,1,4,1,4,17.997933450259264,1,4.8271559051077295,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_strict_naive,GSE294669,Monocyte,1,4,1,4,0.2383104996747952,1,-0.7791137790070499,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_strict_naive,GSE294669,Plasma,1,4,1,4,5.2364149481481,1,-1.2192378215354898,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_strict_naive,GSE294669,T_cell,1,4,1,4,-6.196105410814005,1,-4.83065758845925,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_strict_naive,GSE294669,Combined_fibroblast,1,4,1,4,-6.792466073807624,1,-0.15570427998755076,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_strict_naive,GSE294669,Myeloid_combined,1,4,1,4,-0.6809515694240931,1,-0.9441213823022682,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_broad,GSE294669,Acinar,1,4,1,4,-4.322069679740527,1,9.233707131873121,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_broad,GSE294669,B_cell,1,4,1,4,-6.203160605728264,1,-7.41914510190072,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_broad,GSE294669,CAF,1,4,1,4,-7.360746192904538,1,0.3031385335448,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_broad,GSE294669,Dendritic,1,4,1,4,0.02247180685940233,1,-0.67776588114775,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_broad,GSE294669,Ductal_Metaplastic,1,4,1,4,-0.5636904154487223,1,-0.9773648250676898,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_broad,GSE294669,Ductal_Normal,1,4,1,4,1.312942253894113,1,2.58153963214386,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_broad,GSE294669,Endocrine,1,4,1,4,0.17917819334746266,1,-0.5301575104337,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_broad,GSE294669,Endothelial,1,4,1,4,0.009503102454877163,1,0.11175172170969985,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_broad,GSE294669,Fibroblast_PSC,1,4,1,4,0.5682801190969172,1,-0.4588428135323501,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_broad,GSE294669,Macrophage,1,4,1,4,-0.9192620690988875,1,-0.16500760329521968,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_broad,GSE294669,Malignant_Epithelial,1,4,1,4,17.997933450259264,1,4.8271559051077295,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_broad,GSE294669,Monocyte,1,4,1,4,0.2383104996747952,1,-0.7791137790070499,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_broad,GSE294669,Plasma,1,4,1,4,5.2364149481481,1,-1.2192378215354898,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_broad,GSE294669,T_cell,1,4,1,4,-6.196105410814005,1,-4.83065758845925,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_broad,GSE294669,Combined_fibroblast,1,4,1,4,-6.792466073807624,1,-0.15570427998755076,Descriptive; small groups or unresolved identity/diagnosis
+original,panin_vs_pdac_broad,GSE294669,Myeloid_combined,1,4,1,4,-0.6809515694240931,1,-0.9441213823022682,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,GSE233293,Acinar,9,3,0,0,-6.46975114488193,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,syn61831984,Acinar,3,1,3,1,-15.756286789204793,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,GSE233293,B_cell,9,3,0,0,6.013239838331331,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,syn61831984,B_cell,3,1,3,1,-0.701796660196783,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,GSE233293,CAF,9,3,0,0,5.976206796949854,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,syn61831984,CAF,3,1,3,1,12.235464570764199,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,GSE233293,Dendritic,9,3,0,0,0.03190519917954226,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,syn61831984,Dendritic,3,1,3,1,0.12227204165138078,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,GSE233293,Ductal_Metaplastic,9,3,0,0,-1.2930770381800014,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,syn61831984,Ductal_Metaplastic,3,1,3,1,-0.5857375029595194,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,GSE233293,Ductal_Normal,9,3,0,0,-1.990959021140519,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,syn61831984,Ductal_Normal,3,1,3,1,-0.4576964076734441,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,GSE233293,Endocrine,9,3,0,0,-0.911694131096795,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,syn61831984,Endocrine,3,1,3,1,0.08047562776775097,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,GSE233293,Endothelial,9,3,0,0,-0.8995898085244494,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,syn61831984,Endothelial,3,1,3,1,1.4308833585621086,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,GSE233293,Fibroblast_PSC,9,3,0,0,1.0354880047351882,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,syn61831984,Fibroblast_PSC,3,1,3,1,6.35704418703734,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,GSE233293,Macrophage,9,3,0,0,3.356764203365904,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,syn61831984,Macrophage,3,1,3,1,2.8322598514685646,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,GSE233293,Malignant_Epithelial,9,3,0,0,-4.272942758920029,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,syn61831984,Malignant_Epithelial,3,1,3,1,-6.7542358639218785,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,GSE233293,Monocyte,9,3,0,0,0.6945317701868305,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,syn61831984,Monocyte,3,1,3,1,-0.006696775840443758,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,GSE233293,Plasma,9,3,0,0,-4.312478352198855,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,syn61831984,Plasma,3,1,3,1,-2.585903823859877,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,GSE233293,T_cell,9,3,0,0,3.0423564421939315,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,syn61831984,T_cell,3,1,3,1,3.7899541864053976,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,GSE233293,Combined_fibroblast,9,3,0,0,7.011694801685045,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,syn61831984,Combined_fibroblast,3,1,3,1,18.592508757801536,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,GSE233293,Myeloid_combined,9,3,0,0,4.051295973552738,0,,Descriptive; small groups or unresolved identity/diagnosis
+original,ipmn_vs_pdac_broad,syn61831984,Myeloid_combined,3,1,3,1,2.8255630756281223,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_strict_naive,Lyman_extended,Acinar,8,4,1,4,-16.628229439144242,1,9.233707131873121,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_strict_naive,Lyman_extended,B_cell,8,4,1,4,-1.9753347680896636,1,-7.41914510190072,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_strict_naive,Lyman_extended,CAF,8,4,1,4,11.617033239318012,1,0.3031385335448,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_strict_naive,Lyman_extended,Dendritic,8,4,1,4,-2.79517594439974,1,-0.67776588114775,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_strict_naive,Lyman_extended,Ductal_Metaplastic,8,4,1,4,-3.068929697165251,1,-0.9773648250676898,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_strict_naive,Lyman_extended,Ductal_Normal,8,4,1,4,-2.455735900339125,1,2.58153963214386,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_strict_naive,Lyman_extended,Endocrine,8,4,1,4,-3.4526058624424136,1,-0.5301575104337,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_strict_naive,Lyman_extended,Endothelial,8,4,1,4,-2.6000411654431885,1,0.11175172170969985,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_strict_naive,Lyman_extended,Fibroblast_PSC,8,4,1,4,-0.639720334688778,1,-0.4588428135323501,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_strict_naive,Lyman_extended,Macrophage,8,4,1,4,5.460262745165463,1,-0.16500760329521968,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_strict_naive,Lyman_extended,Malignant_Epithelial,8,4,1,4,17.460569098658024,1,4.8271559051077295,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_strict_naive,Lyman_extended,Monocyte,8,4,1,4,-2.394224777684181,1,-0.7791137790070499,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_strict_naive,Lyman_extended,Plasma,8,4,1,4,1.897363891277941,1,-1.2192378215354898,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_strict_naive,Lyman_extended,T_cell,8,4,1,4,-0.42523108502286466,1,-4.83065758845925,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_strict_naive,Lyman_extended,Combined_fibroblast,8,4,1,4,10.977312904629233,1,-0.15570427998755076,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_strict_naive,Lyman_extended,Myeloid_combined,8,4,1,4,3.0660379674812805,1,-0.9441213823022682,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_broad,Lyman_extended,Acinar,8,4,1,4,-16.628229439144242,1,9.233707131873121,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_broad,Lyman_extended,B_cell,8,4,1,4,-1.9753347680896636,1,-7.41914510190072,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_broad,Lyman_extended,CAF,8,4,1,4,11.617033239318012,1,0.3031385335448,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_broad,Lyman_extended,Dendritic,8,4,1,4,-2.79517594439974,1,-0.67776588114775,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_broad,Lyman_extended,Ductal_Metaplastic,8,4,1,4,-3.068929697165251,1,-0.9773648250676898,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_broad,Lyman_extended,Ductal_Normal,8,4,1,4,-2.455735900339125,1,2.58153963214386,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_broad,Lyman_extended,Endocrine,8,4,1,4,-3.4526058624424136,1,-0.5301575104337,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_broad,Lyman_extended,Endothelial,8,4,1,4,-2.6000411654431885,1,0.11175172170969985,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_broad,Lyman_extended,Fibroblast_PSC,8,4,1,4,-0.639720334688778,1,-0.4588428135323501,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_broad,Lyman_extended,Macrophage,8,4,1,4,5.460262745165463,1,-0.16500760329521968,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_broad,Lyman_extended,Malignant_Epithelial,8,4,1,4,17.460569098658024,1,4.8271559051077295,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_broad,Lyman_extended,Monocyte,8,4,1,4,-2.394224777684181,1,-0.7791137790070499,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_broad,Lyman_extended,Plasma,8,4,1,4,1.897363891277941,1,-1.2192378215354898,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_broad,Lyman_extended,T_cell,8,4,1,4,-0.42523108502286466,1,-4.83065758845925,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_broad,Lyman_extended,Combined_fibroblast,8,4,1,4,10.977312904629233,1,-0.15570427998755076,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,panin_vs_pdac_broad,Lyman_extended,Myeloid_combined,8,4,1,4,3.0660379674812805,1,-0.9441213823022682,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,GSE233293,Acinar,9,3,0,0,-6.46975114488193,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,syn61831984,Acinar,3,1,3,1,-15.756286789204793,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,GSE233293,B_cell,9,3,0,0,6.013239838331331,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,syn61831984,B_cell,3,1,3,1,-0.701796660196783,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,GSE233293,CAF,9,3,0,0,5.976206796949854,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,syn61831984,CAF,3,1,3,1,12.235464570764199,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,GSE233293,Dendritic,9,3,0,0,0.03190519917954226,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,syn61831984,Dendritic,3,1,3,1,0.12227204165138078,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,GSE233293,Ductal_Metaplastic,9,3,0,0,-1.2930770381800014,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,syn61831984,Ductal_Metaplastic,3,1,3,1,-0.5857375029595194,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,GSE233293,Ductal_Normal,9,3,0,0,-1.990959021140519,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,syn61831984,Ductal_Normal,3,1,3,1,-0.4576964076734441,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,GSE233293,Endocrine,9,3,0,0,-0.911694131096795,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,syn61831984,Endocrine,3,1,3,1,0.08047562776775097,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,GSE233293,Endothelial,9,3,0,0,-0.8995898085244494,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,syn61831984,Endothelial,3,1,3,1,1.4308833585621086,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,GSE233293,Fibroblast_PSC,9,3,0,0,1.0354880047351882,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,syn61831984,Fibroblast_PSC,3,1,3,1,6.35704418703734,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,GSE233293,Macrophage,9,3,0,0,3.356764203365904,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,syn61831984,Macrophage,3,1,3,1,2.8322598514685646,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,GSE233293,Malignant_Epithelial,9,3,0,0,-4.272942758920029,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,syn61831984,Malignant_Epithelial,3,1,3,1,-6.7542358639218785,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,GSE233293,Monocyte,9,3,0,0,0.6945317701868305,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,syn61831984,Monocyte,3,1,3,1,-0.006696775840443758,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,GSE233293,Plasma,9,3,0,0,-4.312478352198855,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,syn61831984,Plasma,3,1,3,1,-2.585903823859877,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,GSE233293,T_cell,9,3,0,0,3.0423564421939315,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,syn61831984,T_cell,3,1,3,1,3.7899541864053976,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,GSE233293,Combined_fibroblast,9,3,0,0,7.011694801685045,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,syn61831984,Combined_fibroblast,3,1,3,1,18.592508757801536,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,GSE233293,Myeloid_combined,9,3,0,0,4.051295973552738,0,,Descriptive; small groups or unresolved identity/diagnosis
+confirmed,ipmn_vs_pdac_broad,syn61831984,Myeloid_combined,3,1,3,1,2.8255630756281223,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Acinar,7,4,0,4,-18.3862522619162,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,B_cell,7,4,0,4,-1.3713596484270063,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,CAF,7,4,0,4,14.328144586778373,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Dendritic,7,4,0,4,-3.197697051722474,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Ductal_Metaplastic,7,4,0,4,-3.426821023124756,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Ductal_Normal,7,4,0,4,-2.994118493801016,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Endocrine,7,4,0,4,-3.9714321561266823,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Endothelial,7,4,0,4,-2.972833203714341,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Fibroblast_PSC,7,4,0,4,-0.8122918280867343,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Macrophage,7,4,0,4,6.371623432917514,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Malignant_Epithelial,7,4,0,4,17.38380276271499,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Monocyte,7,4,0,4,-2.7703012458783203,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Plasma,7,4,0,4,1.420356597439347,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,T_cell,7,4,0,4,0.399179532947299,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Combined_fibroblast,7,4,0,4,13.51585275869164,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Myeloid_combined,7,4,0,4,3.6013221870391923,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_broad,Lyman_extended,Acinar,7,4,0,4,-18.3862522619162,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_broad,Lyman_extended,B_cell,7,4,0,4,-1.3713596484270063,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_broad,Lyman_extended,CAF,7,4,0,4,14.328144586778373,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_broad,Lyman_extended,Dendritic,7,4,0,4,-3.197697051722474,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_broad,Lyman_extended,Ductal_Metaplastic,7,4,0,4,-3.426821023124756,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_broad,Lyman_extended,Ductal_Normal,7,4,0,4,-2.994118493801016,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_broad,Lyman_extended,Endocrine,7,4,0,4,-3.9714321561266823,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_broad,Lyman_extended,Endothelial,7,4,0,4,-2.972833203714341,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_broad,Lyman_extended,Fibroblast_PSC,7,4,0,4,-0.8122918280867343,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_broad,Lyman_extended,Macrophage,7,4,0,4,6.371623432917514,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_broad,Lyman_extended,Malignant_Epithelial,7,4,0,4,17.38380276271499,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_broad,Lyman_extended,Monocyte,7,4,0,4,-2.7703012458783203,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_broad,Lyman_extended,Plasma,7,4,0,4,1.420356597439347,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_broad,Lyman_extended,T_cell,7,4,0,4,0.399179532947299,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_broad,Lyman_extended,Combined_fibroblast,7,4,0,4,13.51585275869164,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,panin_vs_pdac_broad,Lyman_extended,Myeloid_combined,7,4,0,4,3.6013221870391923,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,GSE233293,Acinar,9,3,0,0,-6.46975114488193,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,syn61831984,Acinar,3,1,3,1,-15.756286789204793,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,GSE233293,B_cell,9,3,0,0,6.013239838331331,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,syn61831984,B_cell,3,1,3,1,-0.701796660196783,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,GSE233293,CAF,9,3,0,0,5.976206796949854,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,syn61831984,CAF,3,1,3,1,12.235464570764199,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,GSE233293,Dendritic,9,3,0,0,0.03190519917954226,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,syn61831984,Dendritic,3,1,3,1,0.12227204165138078,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,GSE233293,Ductal_Metaplastic,9,3,0,0,-1.2930770381800014,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,syn61831984,Ductal_Metaplastic,3,1,3,1,-0.5857375029595194,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,GSE233293,Ductal_Normal,9,3,0,0,-1.990959021140519,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,syn61831984,Ductal_Normal,3,1,3,1,-0.4576964076734441,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,GSE233293,Endocrine,9,3,0,0,-0.911694131096795,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,syn61831984,Endocrine,3,1,3,1,0.08047562776775097,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,GSE233293,Endothelial,9,3,0,0,-0.8995898085244494,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,syn61831984,Endothelial,3,1,3,1,1.4308833585621086,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,GSE233293,Fibroblast_PSC,9,3,0,0,1.0354880047351882,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,syn61831984,Fibroblast_PSC,3,1,3,1,6.35704418703734,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,GSE233293,Macrophage,9,3,0,0,3.356764203365904,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,syn61831984,Macrophage,3,1,3,1,2.8322598514685646,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,GSE233293,Malignant_Epithelial,9,3,0,0,-4.272942758920029,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,syn61831984,Malignant_Epithelial,3,1,3,1,-6.7542358639218785,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,GSE233293,Monocyte,9,3,0,0,0.6945317701868305,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,syn61831984,Monocyte,3,1,3,1,-0.006696775840443758,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,GSE233293,Plasma,9,3,0,0,-4.312478352198855,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,syn61831984,Plasma,3,1,3,1,-2.585903823859877,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,GSE233293,T_cell,9,3,0,0,3.0423564421939315,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,syn61831984,T_cell,3,1,3,1,3.7899541864053976,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,GSE233293,Combined_fibroblast,9,3,0,0,7.011694801685045,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,syn61831984,Combined_fibroblast,3,1,3,1,18.592508757801536,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,GSE233293,Myeloid_combined,9,3,0,0,4.051295973552738,0,,Descriptive; small groups or unresolved identity/diagnosis
+no_panin01,ipmn_vs_pdac_broad,syn61831984,Myeloid_combined,3,1,3,1,2.8255630756281223,0,,Descriptive; small groups or unresolved identity/diagnosis
+candidate_linkage,panin_vs_pdac_strict_naive,Lyman_extended,Acinar,5,4,5,4,-16.409457418742804,4,-17.433597510310854,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_strict_naive,Lyman_extended,B_cell,5,4,5,4,-2.2323056978290348,4,-2.34527378462027,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_strict_naive,Lyman_extended,CAF,5,4,5,4,10.117569004080115,4,9.505882847905726,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_strict_naive,Lyman_extended,Dendritic,5,4,5,4,-2.5046298685751296,4,-2.2814499696423214,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_strict_naive,Lyman_extended,Ductal_Metaplastic,5,4,5,4,-2.9502052575993214,4,-2.835997677551917,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_strict_naive,Lyman_extended,Ductal_Normal,5,4,5,4,-2.216553467840812,4,-2.012396640040075,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_strict_naive,Lyman_extended,Endocrine,5,4,5,4,-3.0584137760773054,4,-2.724963742608683,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_strict_naive,Lyman_extended,Endothelial,5,4,5,4,-2.2062257411630632,4,-1.8282009998376025,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_strict_naive,Lyman_extended,Fibroblast_PSC,5,4,5,4,-0.46285381405871895,4,-0.24020935475547264,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_strict_naive,Lyman_extended,Macrophage,5,4,5,4,4.840542580592379,4,4.448487560631229,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_strict_naive,Lyman_extended,Malignant_Epithelial,5,4,5,4,17.59225459172004,4,17.700194340252786,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_strict_naive,Lyman_extended,Monocyte,5,4,5,4,-2.0682893158934315,4,-1.759254035061595,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_strict_naive,Lyman_extended,Plasma,5,4,5,4,2.36172085017568,4,2.7940784951144626,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_strict_naive,Lyman_extended,T_cell,5,4,5,4,-0.8031526687886009,4,-0.9872995294754164,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_strict_naive,Lyman_extended,Combined_fibroblast,5,4,5,4,9.654715190021395,4,9.265673493150251,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_strict_naive,Lyman_extended,Myeloid_combined,5,4,5,4,2.7722532646989455,4,2.6892335255696334,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_broad,Lyman_extended,Acinar,5,4,5,4,-16.409457418742804,4,-17.433597510310854,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_broad,Lyman_extended,B_cell,5,4,5,4,-2.2323056978290348,4,-2.34527378462027,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_broad,Lyman_extended,CAF,5,4,5,4,10.117569004080115,4,9.505882847905726,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_broad,Lyman_extended,Dendritic,5,4,5,4,-2.5046298685751296,4,-2.2814499696423214,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_broad,Lyman_extended,Ductal_Metaplastic,5,4,5,4,-2.9502052575993214,4,-2.835997677551917,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_broad,Lyman_extended,Ductal_Normal,5,4,5,4,-2.216553467840812,4,-2.012396640040075,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_broad,Lyman_extended,Endocrine,5,4,5,4,-3.0584137760773054,4,-2.724963742608683,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_broad,Lyman_extended,Endothelial,5,4,5,4,-2.2062257411630632,4,-1.8282009998376025,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_broad,Lyman_extended,Fibroblast_PSC,5,4,5,4,-0.46285381405871895,4,-0.24020935475547264,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_broad,Lyman_extended,Macrophage,5,4,5,4,4.840542580592379,4,4.448487560631229,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_broad,Lyman_extended,Malignant_Epithelial,5,4,5,4,17.59225459172004,4,17.700194340252786,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_broad,Lyman_extended,Monocyte,5,4,5,4,-2.0682893158934315,4,-1.759254035061595,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_broad,Lyman_extended,Plasma,5,4,5,4,2.36172085017568,4,2.7940784951144626,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_broad,Lyman_extended,T_cell,5,4,5,4,-0.8031526687886009,4,-0.9872995294754164,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_broad,Lyman_extended,Combined_fibroblast,5,4,5,4,9.654715190021395,4,9.265673493150251,Descriptive; candidate links not confirmed
+candidate_linkage,panin_vs_pdac_broad,Lyman_extended,Myeloid_combined,5,4,5,4,2.7722532646989455,4,2.6892335255696334,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,GSE233293,Acinar,9,3,0,0,-6.46975114488193,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,syn61831984,Acinar,3,1,3,1,-15.756286789204793,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,GSE233293,B_cell,9,3,0,0,6.013239838331331,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,syn61831984,B_cell,3,1,3,1,-0.701796660196783,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,GSE233293,CAF,9,3,0,0,5.976206796949854,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,syn61831984,CAF,3,1,3,1,12.235464570764199,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,GSE233293,Dendritic,9,3,0,0,0.03190519917954226,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,syn61831984,Dendritic,3,1,3,1,0.12227204165138078,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,GSE233293,Ductal_Metaplastic,9,3,0,0,-1.2930770381800014,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,syn61831984,Ductal_Metaplastic,3,1,3,1,-0.5857375029595194,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,GSE233293,Ductal_Normal,9,3,0,0,-1.990959021140519,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,syn61831984,Ductal_Normal,3,1,3,1,-0.4576964076734441,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,GSE233293,Endocrine,9,3,0,0,-0.911694131096795,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,syn61831984,Endocrine,3,1,3,1,0.08047562776775097,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,GSE233293,Endothelial,9,3,0,0,-0.8995898085244494,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,syn61831984,Endothelial,3,1,3,1,1.4308833585621086,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,GSE233293,Fibroblast_PSC,9,3,0,0,1.0354880047351882,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,syn61831984,Fibroblast_PSC,3,1,3,1,6.35704418703734,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,GSE233293,Macrophage,9,3,0,0,3.356764203365904,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,syn61831984,Macrophage,3,1,3,1,2.8322598514685646,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,GSE233293,Malignant_Epithelial,9,3,0,0,-4.272942758920029,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,syn61831984,Malignant_Epithelial,3,1,3,1,-6.7542358639218785,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,GSE233293,Monocyte,9,3,0,0,0.6945317701868305,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,syn61831984,Monocyte,3,1,3,1,-0.006696775840443758,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,GSE233293,Plasma,9,3,0,0,-4.312478352198855,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,syn61831984,Plasma,3,1,3,1,-2.585903823859877,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,GSE233293,T_cell,9,3,0,0,3.0423564421939315,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,syn61831984,T_cell,3,1,3,1,3.7899541864053976,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,GSE233293,Combined_fibroblast,9,3,0,0,7.011694801685045,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,syn61831984,Combined_fibroblast,3,1,3,1,18.592508757801536,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,GSE233293,Myeloid_combined,9,3,0,0,4.051295973552738,0,,Descriptive; candidate links not confirmed
+candidate_linkage,ipmn_vs_pdac_broad,syn61831984,Myeloid_combined,3,1,3,1,2.8255630756281223,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Acinar,4,4,4,4,-19.431304353493374,3,-26.322699057705517,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,B_cell,4,4,4,4,-1.2395919708542265,3,-0.6539833455267863,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,CAF,4,4,4,4,14.487147803326279,3,12.573464286026034,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Dendritic,4,4,4,4,-3.1364052874337633,3,-2.816011332473845,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Ductal_Metaplastic,4,4,4,4,-3.54683396813697,3,-3.4555419617133265,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Ductal_Normal,4,4,4,4,-3.0989273982745438,3,-3.5437087307680533,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Endocrine,4,4,4,4,-3.8678117684334974,3,-3.4565658200003435,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Endothelial,4,4,4,4,-2.7601579520675488,3,-2.4748519070200365,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Fibroblast_PSC,4,4,4,4,-0.7206372973476282,3,-0.16733153516318017,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Macrophage,4,4,4,4,6.280493743015196,3,5.986319281940045,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Malignant_Epithelial,4,4,4,4,17.49083487708523,3,21.991207151967807,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Monocyte,4,4,4,4,-2.6449392697854877,3,-2.085967453746444,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Plasma,4,4,4,4,1.6430473256825748,3,4.131850600664447,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,T_cell,4,4,4,4,0.5450855167177505,3,0.293819823519195,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Combined_fibroblast,4,4,4,4,13.766510505978646,3,12.40613275086285,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_strict_naive,Lyman_extended,Myeloid_combined,4,4,4,4,3.6355544732297047,3,3.900351828193601,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_broad,Lyman_extended,Acinar,4,4,4,4,-19.431304353493374,3,-26.322699057705517,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_broad,Lyman_extended,B_cell,4,4,4,4,-1.2395919708542265,3,-0.6539833455267863,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_broad,Lyman_extended,CAF,4,4,4,4,14.487147803326279,3,12.573464286026034,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_broad,Lyman_extended,Dendritic,4,4,4,4,-3.1364052874337633,3,-2.816011332473845,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_broad,Lyman_extended,Ductal_Metaplastic,4,4,4,4,-3.54683396813697,3,-3.4555419617133265,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_broad,Lyman_extended,Ductal_Normal,4,4,4,4,-3.0989273982745438,3,-3.5437087307680533,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_broad,Lyman_extended,Endocrine,4,4,4,4,-3.8678117684334974,3,-3.4565658200003435,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_broad,Lyman_extended,Endothelial,4,4,4,4,-2.7601579520675488,3,-2.4748519070200365,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_broad,Lyman_extended,Fibroblast_PSC,4,4,4,4,-0.7206372973476282,3,-0.16733153516318017,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_broad,Lyman_extended,Macrophage,4,4,4,4,6.280493743015196,3,5.986319281940045,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_broad,Lyman_extended,Malignant_Epithelial,4,4,4,4,17.49083487708523,3,21.991207151967807,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_broad,Lyman_extended,Monocyte,4,4,4,4,-2.6449392697854877,3,-2.085967453746444,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_broad,Lyman_extended,Plasma,4,4,4,4,1.6430473256825748,3,4.131850600664447,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_broad,Lyman_extended,T_cell,4,4,4,4,0.5450855167177505,3,0.293819823519195,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_broad,Lyman_extended,Combined_fibroblast,4,4,4,4,13.766510505978646,3,12.40613275086285,Descriptive; candidate links not confirmed
+candidate_no_panin01,panin_vs_pdac_broad,Lyman_extended,Myeloid_combined,4,4,4,4,3.6355544732297047,3,3.900351828193601,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,GSE233293,Acinar,9,3,0,0,-6.46975114488193,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,syn61831984,Acinar,3,1,3,1,-15.756286789204793,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,GSE233293,B_cell,9,3,0,0,6.013239838331331,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,syn61831984,B_cell,3,1,3,1,-0.701796660196783,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,GSE233293,CAF,9,3,0,0,5.976206796949854,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,syn61831984,CAF,3,1,3,1,12.235464570764199,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,GSE233293,Dendritic,9,3,0,0,0.03190519917954226,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,syn61831984,Dendritic,3,1,3,1,0.12227204165138078,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,GSE233293,Ductal_Metaplastic,9,3,0,0,-1.2930770381800014,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,syn61831984,Ductal_Metaplastic,3,1,3,1,-0.5857375029595194,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,GSE233293,Ductal_Normal,9,3,0,0,-1.990959021140519,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,syn61831984,Ductal_Normal,3,1,3,1,-0.4576964076734441,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,GSE233293,Endocrine,9,3,0,0,-0.911694131096795,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,syn61831984,Endocrine,3,1,3,1,0.08047562776775097,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,GSE233293,Endothelial,9,3,0,0,-0.8995898085244494,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,syn61831984,Endothelial,3,1,3,1,1.4308833585621086,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,GSE233293,Fibroblast_PSC,9,3,0,0,1.0354880047351882,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,syn61831984,Fibroblast_PSC,3,1,3,1,6.35704418703734,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,GSE233293,Macrophage,9,3,0,0,3.356764203365904,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,syn61831984,Macrophage,3,1,3,1,2.8322598514685646,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,GSE233293,Malignant_Epithelial,9,3,0,0,-4.272942758920029,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,syn61831984,Malignant_Epithelial,3,1,3,1,-6.7542358639218785,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,GSE233293,Monocyte,9,3,0,0,0.6945317701868305,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,syn61831984,Monocyte,3,1,3,1,-0.006696775840443758,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,GSE233293,Plasma,9,3,0,0,-4.312478352198855,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,syn61831984,Plasma,3,1,3,1,-2.585903823859877,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,GSE233293,T_cell,9,3,0,0,3.0423564421939315,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,syn61831984,T_cell,3,1,3,1,3.7899541864053976,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,GSE233293,Combined_fibroblast,9,3,0,0,7.011694801685045,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,syn61831984,Combined_fibroblast,3,1,3,1,18.592508757801536,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,GSE233293,Myeloid_combined,9,3,0,0,4.051295973552738,0,,Descriptive; candidate links not confirmed
+candidate_no_panin01,ipmn_vs_pdac_broad,syn61831984,Myeloid_combined,3,1,3,1,2.8255630756281223,0,,Descriptive; candidate links not confirmed
+omit_lyman,ipmn_vs_pdac_broad,GSE233293,Acinar,9,3,0,0,-6.46975114488193,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,syn61831984,Acinar,3,1,3,1,-15.756286789204793,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,GSE233293,B_cell,9,3,0,0,6.013239838331331,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,syn61831984,B_cell,3,1,3,1,-0.701796660196783,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,GSE233293,CAF,9,3,0,0,5.976206796949854,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,syn61831984,CAF,3,1,3,1,12.235464570764199,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,GSE233293,Dendritic,9,3,0,0,0.03190519917954226,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,syn61831984,Dendritic,3,1,3,1,0.12227204165138078,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,GSE233293,Ductal_Metaplastic,9,3,0,0,-1.2930770381800014,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,syn61831984,Ductal_Metaplastic,3,1,3,1,-0.5857375029595194,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,GSE233293,Ductal_Normal,9,3,0,0,-1.990959021140519,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,syn61831984,Ductal_Normal,3,1,3,1,-0.4576964076734441,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,GSE233293,Endocrine,9,3,0,0,-0.911694131096795,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,syn61831984,Endocrine,3,1,3,1,0.08047562776775097,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,GSE233293,Endothelial,9,3,0,0,-0.8995898085244494,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,syn61831984,Endothelial,3,1,3,1,1.4308833585621086,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,GSE233293,Fibroblast_PSC,9,3,0,0,1.0354880047351882,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,syn61831984,Fibroblast_PSC,3,1,3,1,6.35704418703734,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,GSE233293,Macrophage,9,3,0,0,3.356764203365904,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,syn61831984,Macrophage,3,1,3,1,2.8322598514685646,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,GSE233293,Malignant_Epithelial,9,3,0,0,-4.272942758920029,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,syn61831984,Malignant_Epithelial,3,1,3,1,-6.7542358639218785,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,GSE233293,Monocyte,9,3,0,0,0.6945317701868305,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,syn61831984,Monocyte,3,1,3,1,-0.006696775840443758,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,GSE233293,Plasma,9,3,0,0,-4.312478352198855,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,syn61831984,Plasma,3,1,3,1,-2.585903823859877,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,GSE233293,T_cell,9,3,0,0,3.0423564421939315,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,syn61831984,T_cell,3,1,3,1,3.7899541864053976,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,GSE233293,Combined_fibroblast,9,3,0,0,7.011694801685045,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,syn61831984,Combined_fibroblast,3,1,3,1,18.592508757801536,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,GSE233293,Myeloid_combined,9,3,0,0,4.051295973552738,0,,Descriptive; small groups or unresolved identity/diagnosis
+omit_lyman,ipmn_vs_pdac_broad,syn61831984,Myeloid_combined,3,1,3,1,2.8255630756281223,0,,Descriptive; small groups or unresolved identity/diagnosis

@@ -1,0 +1,24 @@
+{
+  "status": "DESCRIPTIVE_FIGURE_ONLY",
+  "panel_d_measure": "raw_candidate_count_difference",
+  "input_sha256": {
+    "quant_manifest": "48b0236f888d2813385bbcb536d1eb6cd61ae6decc0f97bb0bbf7b793d8f3489",
+    "counts": "662af257b79061d899b20c598b40222239e61c5f98c3c6a263cc448f5595392c",
+    "contrasts": "bf2fb74a6141c67ca223d31e61f324b8321df50cd94c0a1af9b4d9afa2781096",
+    "cells": "c7644c2dc2d4a067d265d1f306e298c91ea0727b70b7a3a4cbcb4698991c73ca",
+    "vertices": "3c8940f09215dbb701d243cc0ce5870e3140e783ecda617928464d0e92b9c6b9",
+    "registration": "da7f04a0d084e25dd0e81c2bf032086fe4bafe1e501e7270ade4f468650ccf11",
+    "annotation": "f4cf56d57965bc4e67748f1f7169c1419dfd7b0c8962c5e058654a5ffab73e97",
+    "membership": "f1ab92e51c5bc4c85f2c819471313d3d52cb069540aa7ceb4aad6cac55431ae5",
+    "image": "c4bae94d645e3bd09d4bc8d2629477844d98309b4209ef7c3c05ad05fb59da65",
+    "experiment": "4a7abd4656f5ecf518416294d6d59f8cafe63afa59548a876b349d0519be343b"
+  },
+  "primary": "core_marker_supported",
+  "n_cells": 70,
+  "n_ducts": 1,
+  "n_patients": 1,
+  "tissue_area_verified": false,
+  "no_new_classification_or_roi_selection": true,
+  "registration_rmse_um": 15.98544284425588,
+  "registration_loo_max_error_um": 73.14842227369347
+}

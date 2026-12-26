@@ -1,0 +1,105 @@
+figure_panel,cohort,patient_id,display_id,population,metric,unit,contrast
+3B,Bell,Bell_P01,B1,Combined_fibroblast,raw_composition_delta,estimated abundance per spot,-1.023875140196079
+3C,Bell,Bell_P01,B1,Combined_fibroblast,relative_composition_delta,percentage points,-3.1411642944751397
+3B,Bell,Bell_P02,B2,Combined_fibroblast,raw_composition_delta,estimated abundance per spot,-1.8744898216145804
+3C,Bell,Bell_P02,B2,Combined_fibroblast,relative_composition_delta,percentage points,-4.30417495790619
+3B,Bell,Bell_P03,B3,Combined_fibroblast,raw_composition_delta,estimated abundance per spot,-3.446213167187499
+3C,Bell,Bell_P03,B3,Combined_fibroblast,relative_composition_delta,percentage points,-12.65640688567345
+3B,Bell,Bell_P04,B4,Combined_fibroblast,raw_composition_delta,estimated abundance per spot,-0.7196224624242424
+3C,Bell,Bell_P04,B4,Combined_fibroblast,relative_composition_delta,percentage points,-3.59396858900235
+3B,Elhossiny,Donor_19,E4,Combined_fibroblast,raw_composition_delta,estimated abundance per spot,-0.1189986828835859
+3C,Elhossiny,Donor_19,E4,Combined_fibroblast,relative_composition_delta,percentage points,0.000334463288961806
+3B,Elhossiny,Donor_3,E1,Combined_fibroblast,raw_composition_delta,estimated abundance per spot,-0.4904299556897785
+3C,Elhossiny,Donor_3,E1,Combined_fibroblast,relative_composition_delta,percentage points,-9.239578462766291
+3B,Elhossiny,Donor_4,E2,Combined_fibroblast,raw_composition_delta,estimated abundance per spot,-0.5036411489975063
+3C,Elhossiny,Donor_4,E2,Combined_fibroblast,relative_composition_delta,percentage points,-6.3304200990262505
+3B,Elhossiny,Donor_9,E3,Combined_fibroblast,raw_composition_delta,estimated abundance per spot,-0.043307470501253
+3C,Elhossiny,Donor_9,E3,Combined_fibroblast,relative_composition_delta,percentage points,-2.36786480293503
+3D,Bell,Bell_P01,B1,Combined_fibroblast,raw_exposure_log2,log2(PanIN / duct),-0.4563314508361873
+3E,Bell,Bell_P01,B1,Combined_fibroblast,relative_exposure_log2,log2(PanIN / duct),-0.2197744359312683
+3D,Bell,Bell_P02,B2,Combined_fibroblast,raw_exposure_log2,log2(PanIN / duct),-0.442724811868875
+3E,Bell,Bell_P02,B2,Combined_fibroblast,relative_exposure_log2,log2(PanIN / duct),-0.3184897620038215
+3D,Bell,Bell_P03,B3,Combined_fibroblast,raw_exposure_log2,log2(PanIN / duct),-0.95419151170384
+3E,Bell,Bell_P03,B3,Combined_fibroblast,relative_exposure_log2,log2(PanIN / duct),-1.190425453431924
+3D,Bell,Bell_P04,B4,Combined_fibroblast,raw_exposure_log2,log2(PanIN / duct),-0.3240927492022077
+3E,Bell,Bell_P04,B4,Combined_fibroblast,relative_exposure_log2,log2(PanIN / duct),-0.4369300623569107
+3D,Elhossiny,Donor_19,E4,Combined_fibroblast,raw_exposure_log2,log2(PanIN / duct),-0.6049663143821213
+3E,Elhossiny,Donor_19,E4,Combined_fibroblast,relative_exposure_log2,log2(PanIN / duct),0.2049100879166567
+3D,Elhossiny,Donor_3,E1,Combined_fibroblast,raw_exposure_log2,log2(PanIN / duct),-1.277109177195768
+3E,Elhossiny,Donor_3,E1,Combined_fibroblast,relative_exposure_log2,log2(PanIN / duct),-1.4778569091212466
+3D,Elhossiny,Donor_4,E2,Combined_fibroblast,raw_exposure_log2,log2(PanIN / duct),-0.7744234407993499
+3E,Elhossiny,Donor_4,E2,Combined_fibroblast,relative_exposure_log2,log2(PanIN / duct),-0.7233875159253935
+3D,Elhossiny,Donor_9,E3,Combined_fibroblast,raw_exposure_log2,log2(PanIN / duct),-0.3838691904802821
+3E,Elhossiny,Donor_9,E3,Combined_fibroblast,relative_exposure_log2,log2(PanIN / duct),-0.3130782454564864
+4D,Bell,Bell_P01,B1,Combined_fibroblast,clr12_amalgamated_log2,log2 CLR difference,-0.4095590680784868
+4D,Bell,Bell_P01,B1,Combined_myeloid,clr12_amalgamated_log2,log2 CLR difference,-0.0148371386934207
+4D,Bell,Bell_P01,B1,Endothelial,clr12_amalgamated_log2,log2 CLR difference,-0.2268525592743933
+4B,Bell,Bell_P01,B1,Combined_fibroblast,non_ductal_fraction,percentage points,-0.41245265037135
+4B,Bell,Bell_P01,B1,Combined_myeloid,non_ductal_fraction,percentage points,2.93366971309004
+4B,Bell,Bell_P01,B1,Endothelial,non_ductal_fraction,percentage points,0.53636265237429
+4C,Bell,Bell_P01,B1,Combined_fibroblast,non_epithelial_fraction,percentage points,-5.46014085123268
+4C,Bell,Bell_P01,B1,Combined_myeloid,non_epithelial_fraction,percentage points,0.50020602187523
+4C,Bell,Bell_P01,B1,Endothelial,non_epithelial_fraction,percentage points,-1.61676752064909
+4D,Bell,Bell_P02,B2,Combined_fibroblast,clr12_amalgamated_log2,log2 CLR difference,-0.3763963931210182
+4D,Bell,Bell_P02,B2,Combined_myeloid,clr12_amalgamated_log2,log2 CLR difference,-0.127585253251209
+4D,Bell,Bell_P02,B2,Endothelial,clr12_amalgamated_log2,log2 CLR difference,-0.0408316512724742
+4B,Bell,Bell_P02,B2,Combined_fibroblast,non_ductal_fraction,percentage points,-4.17819632997476
+4B,Bell,Bell_P02,B2,Combined_myeloid,non_ductal_fraction,percentage points,-0.90415993852094
+4B,Bell,Bell_P02,B2,Endothelial,non_ductal_fraction,percentage points,0.09720803797631
+4C,Bell,Bell_P02,B2,Combined_fibroblast,non_epithelial_fraction,percentage points,-5.56388719341512
+4C,Bell,Bell_P02,B2,Combined_myeloid,non_epithelial_fraction,percentage points,-1.34099097931261
+4C,Bell,Bell_P02,B2,Endothelial,non_epithelial_fraction,percentage points,-0.17973539404577
+4D,Bell,Bell_P03,B3,Combined_fibroblast,clr12_amalgamated_log2,log2 CLR difference,-1.5435813604196442
+4D,Bell,Bell_P03,B3,Combined_myeloid,clr12_amalgamated_log2,log2 CLR difference,-0.5865448656195533
+4D,Bell,Bell_P03,B3,Endothelial,clr12_amalgamated_log2,log2 CLR difference,-0.3655502561088729
+4B,Bell,Bell_P03,B3,Combined_fibroblast,non_ductal_fraction,percentage points,-17.43918956118398
+4B,Bell,Bell_P03,B3,Combined_myeloid,non_ductal_fraction,percentage points,-2.5077174429950397
+4B,Bell,Bell_P03,B3,Endothelial,non_ductal_fraction,percentage points,-0.5031884281984
+4C,Bell,Bell_P03,B3,Combined_fibroblast,non_epithelial_fraction,percentage points,-17.12878948257035
+4C,Bell,Bell_P03,B3,Combined_myeloid,non_epithelial_fraction,percentage points,-0.07224029222575
+4C,Bell,Bell_P03,B3,Endothelial,non_epithelial_fraction,percentage points,1.87332929114684
+4D,Bell,Bell_P04,B4,Combined_fibroblast,clr12_amalgamated_log2,log2 CLR difference,-0.343052573085809
+4D,Bell,Bell_P04,B4,Combined_myeloid,clr12_amalgamated_log2,log2 CLR difference,0.1397253726091155
+4D,Bell,Bell_P04,B4,Endothelial,clr12_amalgamated_log2,log2 CLR difference,-0.1996159650884948
+4B,Bell,Bell_P04,B4,Combined_fibroblast,non_ductal_fraction,percentage points,-1.63662737833698
+4B,Bell,Bell_P04,B4,Combined_myeloid,non_ductal_fraction,percentage points,3.3837990613749
+4B,Bell,Bell_P04,B4,Endothelial,non_ductal_fraction,percentage points,-0.23959922068085
+4C,Bell,Bell_P04,B4,Combined_fibroblast,non_epithelial_fraction,percentage points,-5.83450916236117
+4C,Bell,Bell_P04,B4,Combined_myeloid,non_epithelial_fraction,percentage points,1.07570278587734
+4C,Bell,Bell_P04,B4,Endothelial,non_epithelial_fraction,percentage points,-2.3218805913325298
+4D,Elhossiny,Donor_19,E4,Combined_fibroblast,clr12_amalgamated_log2,log2 CLR difference,0.6895422963012842
+4D,Elhossiny,Donor_19,E4,Combined_myeloid,clr12_amalgamated_log2,log2 CLR difference,-1.0199836191998064
+4D,Elhossiny,Donor_19,E4,Endothelial,clr12_amalgamated_log2,log2 CLR difference,-0.7073165613535701
+4B,Elhossiny,Donor_19,E4,Combined_fibroblast,non_ductal_fraction,percentage points,10.596436003298
+4B,Elhossiny,Donor_19,E4,Combined_myeloid,non_ductal_fraction,percentage points,-4.87142534594958
+4B,Elhossiny,Donor_19,E4,Endothelial,non_ductal_fraction,percentage points,-2.28281698633586
+4C,Elhossiny,Donor_19,E4,Combined_fibroblast,non_epithelial_fraction,percentage points,14.99059037346452
+4C,Elhossiny,Donor_19,E4,Combined_myeloid,non_epithelial_fraction,percentage points,-11.880979283771701
+4C,Elhossiny,Donor_19,E4,Endothelial,non_epithelial_fraction,percentage points,-4.841799926478229
+4D,Elhossiny,Donor_3,E1,Combined_fibroblast,clr12_amalgamated_log2,log2 CLR difference,-1.2153121283829806
+4D,Elhossiny,Donor_3,E1,Combined_myeloid,clr12_amalgamated_log2,log2 CLR difference,-0.2282346454714213
+4D,Elhossiny,Donor_3,E1,Endothelial,clr12_amalgamated_log2,log2 CLR difference,-0.3842501989487372
+4B,Elhossiny,Donor_3,E1,Combined_fibroblast,non_ductal_fraction,percentage points,-11.15280383074623
+4B,Elhossiny,Donor_3,E1,Combined_myeloid,non_ductal_fraction,percentage points,0.46673807092933994
+4B,Elhossiny,Donor_3,E1,Endothelial,non_ductal_fraction,percentage points,0.19648680443017003
+4C,Elhossiny,Donor_3,E1,Combined_fibroblast,non_epithelial_fraction,percentage points,-19.25938224170888
+4C,Elhossiny,Donor_3,E1,Combined_myeloid,non_epithelial_fraction,percentage points,1.8293669361597102
+4C,Elhossiny,Donor_3,E1,Endothelial,non_epithelial_fraction,percentage points,-0.36255182820951004
+4D,Elhossiny,Donor_4,E2,Combined_fibroblast,clr12_amalgamated_log2,log2 CLR difference,-1.0713424722416236
+4D,Elhossiny,Donor_4,E2,Combined_myeloid,clr12_amalgamated_log2,log2 CLR difference,-0.6195469547248372
+4D,Elhossiny,Donor_4,E2,Endothelial,clr12_amalgamated_log2,log2 CLR difference,-1.1264983880170245
+4B,Elhossiny,Donor_4,E2,Combined_fibroblast,non_ductal_fraction,percentage points,-8.64034840294555
+4B,Elhossiny,Donor_4,E2,Combined_myeloid,non_ductal_fraction,percentage points,-1.57318578256531
+4B,Elhossiny,Donor_4,E2,Endothelial,non_ductal_fraction,percentage points,-1.8626886066180501
+4C,Elhossiny,Donor_4,E2,Combined_fibroblast,non_epithelial_fraction,percentage points,-15.53743490689912
+4C,Elhossiny,Donor_4,E2,Combined_myeloid,non_epithelial_fraction,percentage points,-6.98293092888142
+4C,Elhossiny,Donor_4,E2,Endothelial,non_epithelial_fraction,percentage points,-5.14950327626885
+4D,Elhossiny,Donor_9,E3,Combined_fibroblast,clr12_amalgamated_log2,log2 CLR difference,-0.2378135738453066
+4D,Elhossiny,Donor_9,E3,Combined_myeloid,clr12_amalgamated_log2,log2 CLR difference,-0.2319031241835537
+4D,Elhossiny,Donor_9,E3,Endothelial,clr12_amalgamated_log2,log2 CLR difference,-0.3236352925360805
+4B,Elhossiny,Donor_9,E3,Combined_fibroblast,non_ductal_fraction,percentage points,-0.49938970876272004
+4B,Elhossiny,Donor_9,E3,Combined_myeloid,non_ductal_fraction,percentage points,-2.88785213802711
+4B,Elhossiny,Donor_9,E3,Endothelial,non_ductal_fraction,percentage points,-2.12823404131166
+4C,Elhossiny,Donor_9,E3,Combined_fibroblast,non_epithelial_fraction,percentage points,-4.1934323791312895
+4C,Elhossiny,Donor_9,E3,Combined_myeloid,non_epithelial_fraction,percentage points,-4.776582926656809
+4C,Elhossiny,Donor_9,E3,Endothelial,non_epithelial_fraction,percentage points,-3.71911277779167

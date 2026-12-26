@@ -1,0 +1,15 @@
+population,requested,present,missing,intended_rank_1,median_intended_relative_to_max
+Acinar,4,4,,4,1.0
+Ductal_Normal,4,4,,0,0.29080741184171255
+Ductal_Metaplastic,4,4,,0,0.018652963882713407
+Malignant_Epithelial,4,4,,4,1.0
+Endocrine,4,4,,4,1.0
+CAF,4,4,,3,1.0
+Fibroblast_PSC,4,4,,0,0.12040720094352597
+Endothelial,4,3,PECAM1,3,1.0
+Macrophage,4,4,,4,1.0
+Monocyte,4,4,,3,1.0
+Dendritic,4,4,,2,0.9214605910205638
+B_cell,4,4,,4,1.0
+Plasma,4,3,IGHG1,1,0.539026625921517
+T_cell,4,3,TRAC,3,1.0

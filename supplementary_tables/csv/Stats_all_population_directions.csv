@@ -1,0 +1,247 @@
+metric,population,cohort,n_individuals,lower,higher,ties
+clr12_amalgamated_log2,Acinar,Bell,4,3,1,0
+clr12_amalgamated_log2,Acinar,Elhossiny,4,2,2,0
+clr12_amalgamated_log2,Acinar,Pooled directions,8,5,3,0
+clr12_amalgamated_log2,B_cell,Bell,4,0,4,0
+clr12_amalgamated_log2,B_cell,Elhossiny,4,0,4,0
+clr12_amalgamated_log2,B_cell,Pooled directions,8,0,8,0
+clr12_amalgamated_log2,Combined_fibroblast,Bell,4,4,0,0
+clr12_amalgamated_log2,Combined_fibroblast,Elhossiny,4,3,1,0
+clr12_amalgamated_log2,Combined_fibroblast,Pooled directions,8,7,1,0
+clr12_amalgamated_log2,Combined_myeloid,Bell,4,3,1,0
+clr12_amalgamated_log2,Combined_myeloid,Elhossiny,4,4,0,0
+clr12_amalgamated_log2,Combined_myeloid,Pooled directions,8,7,1,0
+clr12_amalgamated_log2,Dendritic,Bell,4,1,3,0
+clr12_amalgamated_log2,Dendritic,Elhossiny,4,0,4,0
+clr12_amalgamated_log2,Dendritic,Pooled directions,8,1,7,0
+clr12_amalgamated_log2,Ductal_Metaplastic,Bell,4,4,0,0
+clr12_amalgamated_log2,Ductal_Metaplastic,Elhossiny,4,4,0,0
+clr12_amalgamated_log2,Ductal_Metaplastic,Pooled directions,8,8,0,0
+clr12_amalgamated_log2,Ductal_Normal,Bell,4,3,1,0
+clr12_amalgamated_log2,Ductal_Normal,Elhossiny,4,4,0,0
+clr12_amalgamated_log2,Ductal_Normal,Pooled directions,8,7,1,0
+clr12_amalgamated_log2,Endocrine,Bell,4,3,1,0
+clr12_amalgamated_log2,Endocrine,Elhossiny,4,3,1,0
+clr12_amalgamated_log2,Endocrine,Pooled directions,8,6,2,0
+clr12_amalgamated_log2,Endothelial,Bell,4,4,0,0
+clr12_amalgamated_log2,Endothelial,Elhossiny,4,4,0,0
+clr12_amalgamated_log2,Endothelial,Pooled directions,8,8,0,0
+clr12_amalgamated_log2,Malignant_Epithelial,Bell,4,0,4,0
+clr12_amalgamated_log2,Malignant_Epithelial,Elhossiny,4,0,4,0
+clr12_amalgamated_log2,Malignant_Epithelial,Pooled directions,8,0,8,0
+clr12_amalgamated_log2,Plasma,Bell,4,1,3,0
+clr12_amalgamated_log2,Plasma,Elhossiny,4,1,3,0
+clr12_amalgamated_log2,Plasma,Pooled directions,8,2,6,0
+clr12_amalgamated_log2,T_cell,Bell,4,0,4,0
+clr12_amalgamated_log2,T_cell,Elhossiny,4,0,4,0
+clr12_amalgamated_log2,T_cell,Pooled directions,8,0,8,0
+clr14_log2,Acinar,Bell,4,3,1,0
+clr14_log2,Acinar,Elhossiny,4,2,2,0
+clr14_log2,Acinar,Pooled directions,8,5,3,0
+clr14_log2,B_cell,Bell,4,0,4,0
+clr14_log2,B_cell,Elhossiny,4,0,4,0
+clr14_log2,B_cell,Pooled directions,8,0,8,0
+clr14_log2,CAF,Bell,4,4,0,0
+clr14_log2,CAF,Elhossiny,4,3,1,0
+clr14_log2,CAF,Pooled directions,8,7,1,0
+clr14_log2,Dendritic,Bell,4,1,3,0
+clr14_log2,Dendritic,Elhossiny,4,0,4,0
+clr14_log2,Dendritic,Pooled directions,8,1,7,0
+clr14_log2,Ductal_Metaplastic,Bell,4,3,1,0
+clr14_log2,Ductal_Metaplastic,Elhossiny,4,4,0,0
+clr14_log2,Ductal_Metaplastic,Pooled directions,8,7,1,0
+clr14_log2,Ductal_Normal,Bell,4,3,1,0
+clr14_log2,Ductal_Normal,Elhossiny,4,4,0,0
+clr14_log2,Ductal_Normal,Pooled directions,8,7,1,0
+clr14_log2,Endocrine,Bell,4,3,1,0
+clr14_log2,Endocrine,Elhossiny,4,3,1,0
+clr14_log2,Endocrine,Pooled directions,8,6,2,0
+clr14_log2,Endothelial,Bell,4,4,0,0
+clr14_log2,Endothelial,Elhossiny,4,4,0,0
+clr14_log2,Endothelial,Pooled directions,8,8,0,0
+clr14_log2,Fibroblast_PSC,Bell,4,4,0,0
+clr14_log2,Fibroblast_PSC,Elhossiny,4,3,1,0
+clr14_log2,Fibroblast_PSC,Pooled directions,8,7,1,0
+clr14_log2,Macrophage,Bell,4,2,2,0
+clr14_log2,Macrophage,Elhossiny,4,4,0,0
+clr14_log2,Macrophage,Pooled directions,8,6,2,0
+clr14_log2,Malignant_Epithelial,Bell,4,0,4,0
+clr14_log2,Malignant_Epithelial,Elhossiny,4,0,4,0
+clr14_log2,Malignant_Epithelial,Pooled directions,8,0,8,0
+clr14_log2,Monocyte,Bell,4,3,1,0
+clr14_log2,Monocyte,Elhossiny,4,4,0,0
+clr14_log2,Monocyte,Pooled directions,8,7,1,0
+clr14_log2,Plasma,Bell,4,0,4,0
+clr14_log2,Plasma,Elhossiny,4,1,3,0
+clr14_log2,Plasma,Pooled directions,8,1,7,0
+clr14_log2,T_cell,Bell,4,0,4,0
+clr14_log2,T_cell,Elhossiny,4,0,4,0
+clr14_log2,T_cell,Pooled directions,8,0,8,0
+non_ductal_fraction,Acinar,Bell,4,3,1,0
+non_ductal_fraction,Acinar,Elhossiny,4,2,2,0
+non_ductal_fraction,Acinar,Pooled directions,8,5,3,0
+non_ductal_fraction,B_cell,Bell,4,0,4,0
+non_ductal_fraction,B_cell,Elhossiny,4,0,4,0
+non_ductal_fraction,B_cell,Pooled directions,8,0,8,0
+non_ductal_fraction,CAF,Bell,4,4,0,0
+non_ductal_fraction,CAF,Elhossiny,4,3,1,0
+non_ductal_fraction,CAF,Pooled directions,8,7,1,0
+non_ductal_fraction,Combined_fibroblast,Bell,4,4,0,0
+non_ductal_fraction,Combined_fibroblast,Elhossiny,4,3,1,0
+non_ductal_fraction,Combined_fibroblast,Pooled directions,8,7,1,0
+non_ductal_fraction,Combined_myeloid,Bell,4,2,2,0
+non_ductal_fraction,Combined_myeloid,Elhossiny,4,3,1,0
+non_ductal_fraction,Combined_myeloid,Pooled directions,8,5,3,0
+non_ductal_fraction,Dendritic,Bell,4,0,4,0
+non_ductal_fraction,Dendritic,Elhossiny,4,0,4,0
+non_ductal_fraction,Dendritic,Pooled directions,8,0,8,0
+non_ductal_fraction,Endocrine,Bell,4,2,2,0
+non_ductal_fraction,Endocrine,Elhossiny,4,3,1,0
+non_ductal_fraction,Endocrine,Pooled directions,8,5,3,0
+non_ductal_fraction,Endothelial,Bell,4,2,2,0
+non_ductal_fraction,Endothelial,Elhossiny,4,3,1,0
+non_ductal_fraction,Endothelial,Pooled directions,8,5,3,0
+non_ductal_fraction,Fibroblast_PSC,Bell,4,3,1,0
+non_ductal_fraction,Fibroblast_PSC,Elhossiny,4,3,1,0
+non_ductal_fraction,Fibroblast_PSC,Pooled directions,8,6,2,0
+non_ductal_fraction,Macrophage,Bell,4,2,2,0
+non_ductal_fraction,Macrophage,Elhossiny,4,4,0,0
+non_ductal_fraction,Macrophage,Pooled directions,8,6,2,0
+non_ductal_fraction,Monocyte,Bell,4,2,2,0
+non_ductal_fraction,Monocyte,Elhossiny,4,2,2,0
+non_ductal_fraction,Monocyte,Pooled directions,8,4,4,0
+non_ductal_fraction,Plasma,Bell,4,0,4,0
+non_ductal_fraction,Plasma,Elhossiny,4,1,3,0
+non_ductal_fraction,Plasma,Pooled directions,8,1,7,0
+non_ductal_fraction,T_cell,Bell,4,0,4,0
+non_ductal_fraction,T_cell,Elhossiny,4,0,4,0
+non_ductal_fraction,T_cell,Pooled directions,8,0,8,0
+non_epithelial_fraction,B_cell,Bell,4,0,4,0
+non_epithelial_fraction,B_cell,Elhossiny,4,0,4,0
+non_epithelial_fraction,B_cell,Pooled directions,8,0,8,0
+non_epithelial_fraction,CAF,Bell,4,4,0,0
+non_epithelial_fraction,CAF,Elhossiny,4,3,1,0
+non_epithelial_fraction,CAF,Pooled directions,8,7,1,0
+non_epithelial_fraction,Combined_fibroblast,Bell,4,4,0,0
+non_epithelial_fraction,Combined_fibroblast,Elhossiny,4,3,1,0
+non_epithelial_fraction,Combined_fibroblast,Pooled directions,8,7,1,0
+non_epithelial_fraction,Combined_myeloid,Bell,4,2,2,0
+non_epithelial_fraction,Combined_myeloid,Elhossiny,4,3,1,0
+non_epithelial_fraction,Combined_myeloid,Pooled directions,8,5,3,0
+non_epithelial_fraction,Dendritic,Bell,4,0,4,0
+non_epithelial_fraction,Dendritic,Elhossiny,4,0,4,0
+non_epithelial_fraction,Dendritic,Pooled directions,8,0,8,0
+non_epithelial_fraction,Endothelial,Bell,4,3,1,0
+non_epithelial_fraction,Endothelial,Elhossiny,4,4,0,0
+non_epithelial_fraction,Endothelial,Pooled directions,8,7,1,0
+non_epithelial_fraction,Fibroblast_PSC,Bell,4,4,0,0
+non_epithelial_fraction,Fibroblast_PSC,Elhossiny,4,3,1,0
+non_epithelial_fraction,Fibroblast_PSC,Pooled directions,8,7,1,0
+non_epithelial_fraction,Macrophage,Bell,4,1,3,0
+non_epithelial_fraction,Macrophage,Elhossiny,4,3,1,0
+non_epithelial_fraction,Macrophage,Pooled directions,8,4,4,0
+non_epithelial_fraction,Monocyte,Bell,4,3,1,0
+non_epithelial_fraction,Monocyte,Elhossiny,4,3,1,0
+non_epithelial_fraction,Monocyte,Pooled directions,8,6,2,0
+non_epithelial_fraction,Plasma,Bell,4,1,3,0
+non_epithelial_fraction,Plasma,Elhossiny,4,1,3,0
+non_epithelial_fraction,Plasma,Pooled directions,8,2,6,0
+non_epithelial_fraction,T_cell,Bell,4,0,4,0
+non_epithelial_fraction,T_cell,Elhossiny,4,0,4,0
+non_epithelial_fraction,T_cell,Pooled directions,8,0,8,0
+raw,Acinar,Bell,4,3,1,0
+raw,Acinar,Elhossiny,4,3,1,0
+raw,Acinar,Pooled directions,8,6,2,0
+raw,B_cell,Bell,4,2,2,0
+raw,B_cell,Elhossiny,4,1,3,0
+raw,B_cell,Pooled directions,8,3,5,0
+raw,CAF,Bell,4,4,0,0
+raw,CAF,Elhossiny,4,4,0,0
+raw,CAF,Pooled directions,8,8,0,0
+raw,Combined_fibroblast,Bell,4,4,0,0
+raw,Combined_fibroblast,Elhossiny,4,4,0,0
+raw,Combined_fibroblast,Pooled directions,8,8,0,0
+raw,Combined_myeloid,Bell,4,4,0,0
+raw,Combined_myeloid,Elhossiny,4,4,0,0
+raw,Combined_myeloid,Pooled directions,8,8,0,0
+raw,Dendritic,Bell,4,2,2,0
+raw,Dendritic,Elhossiny,4,2,2,0
+raw,Dendritic,Pooled directions,8,4,4,0
+raw,Ductal_Metaplastic,Bell,4,3,1,0
+raw,Ductal_Metaplastic,Elhossiny,4,4,0,0
+raw,Ductal_Metaplastic,Pooled directions,8,7,1,0
+raw,Ductal_Normal,Bell,4,3,1,0
+raw,Ductal_Normal,Elhossiny,4,4,0,0
+raw,Ductal_Normal,Pooled directions,8,7,1,0
+raw,Endocrine,Bell,4,3,1,0
+raw,Endocrine,Elhossiny,4,4,0,0
+raw,Endocrine,Pooled directions,8,7,1,0
+raw,Endothelial,Bell,4,4,0,0
+raw,Endothelial,Elhossiny,4,4,0,0
+raw,Endothelial,Pooled directions,8,8,0,0
+raw,Fibroblast_PSC,Bell,4,4,0,0
+raw,Fibroblast_PSC,Elhossiny,4,4,0,0
+raw,Fibroblast_PSC,Pooled directions,8,8,0,0
+raw,Macrophage,Bell,4,3,1,0
+raw,Macrophage,Elhossiny,4,4,0,0
+raw,Macrophage,Pooled directions,8,7,1,0
+raw,Malignant_Epithelial,Bell,4,0,4,0
+raw,Malignant_Epithelial,Elhossiny,4,0,4,0
+raw,Malignant_Epithelial,Pooled directions,8,0,8,0
+raw,Monocyte,Bell,4,4,0,0
+raw,Monocyte,Elhossiny,4,4,0,0
+raw,Monocyte,Pooled directions,8,8,0,0
+raw,Plasma,Bell,4,3,1,0
+raw,Plasma,Elhossiny,4,2,2,0
+raw,Plasma,Pooled directions,8,5,3,0
+raw,T_cell,Bell,4,2,2,0
+raw,T_cell,Elhossiny,4,2,2,0
+raw,T_cell,Pooled directions,8,4,4,0
+relative,Acinar,Bell,4,3,1,0
+relative,Acinar,Elhossiny,4,4,0,0
+relative,Acinar,Pooled directions,8,7,1,0
+relative,B_cell,Bell,4,2,2,0
+relative,B_cell,Elhossiny,4,1,3,0
+relative,B_cell,Pooled directions,8,3,5,0
+relative,CAF,Bell,4,4,0,0
+relative,CAF,Elhossiny,4,3,1,0
+relative,CAF,Pooled directions,8,7,1,0
+relative,Combined_fibroblast,Bell,4,4,0,0
+relative,Combined_fibroblast,Elhossiny,4,3,1,0
+relative,Combined_fibroblast,Pooled directions,8,7,1,0
+relative,Combined_myeloid,Bell,4,4,0,0
+relative,Combined_myeloid,Elhossiny,4,4,0,0
+relative,Combined_myeloid,Pooled directions,8,8,0,0
+relative,Dendritic,Bell,4,2,2,0
+relative,Dendritic,Elhossiny,4,3,1,0
+relative,Dendritic,Pooled directions,8,5,3,0
+relative,Ductal_Metaplastic,Bell,4,4,0,0
+relative,Ductal_Metaplastic,Elhossiny,4,4,0,0
+relative,Ductal_Metaplastic,Pooled directions,8,8,0,0
+relative,Ductal_Normal,Bell,4,4,0,0
+relative,Ductal_Normal,Elhossiny,4,4,0,0
+relative,Ductal_Normal,Pooled directions,8,8,0,0
+relative,Endocrine,Bell,4,3,1,0
+relative,Endocrine,Elhossiny,4,3,1,0
+relative,Endocrine,Pooled directions,8,6,2,0
+relative,Endothelial,Bell,4,4,0,0
+relative,Endothelial,Elhossiny,4,4,0,0
+relative,Endothelial,Pooled directions,8,8,0,0
+relative,Fibroblast_PSC,Bell,4,4,0,0
+relative,Fibroblast_PSC,Elhossiny,4,4,0,0
+relative,Fibroblast_PSC,Pooled directions,8,8,0,0
+relative,Macrophage,Bell,4,4,0,0
+relative,Macrophage,Elhossiny,4,4,0,0
+relative,Macrophage,Pooled directions,8,8,0,0
+relative,Malignant_Epithelial,Bell,4,0,4,0
+relative,Malignant_Epithelial,Elhossiny,4,0,4,0
+relative,Malignant_Epithelial,Pooled directions,8,0,8,0
+relative,Monocyte,Bell,4,4,0,0
+relative,Monocyte,Elhossiny,4,4,0,0
+relative,Monocyte,Pooled directions,8,8,0,0
+relative,Plasma,Bell,4,2,2,0
+relative,Plasma,Elhossiny,4,3,1,0
+relative,Plasma,Pooled directions,8,5,3,0
+relative,T_cell,Bell,4,2,2,0
+relative,T_cell,Elhossiny,4,2,2,0
+relative,T_cell,Pooled directions,8,4,4,0

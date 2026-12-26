@@ -1,0 +1,12 @@
+panel,requested,used,n_requested,n_used,eligible
+inflammatory_program,IL6;CXCL1;CXCL2;CXCL12;CCL2;DPT,IL6;CXCL2;CXCL12;CCL2;DPT,6,5,True
+contractile_program,ACTA2;TAGLN;MYL9;TPM2;POSTN;MMP11,ACTA2;TAGLN;MYL9;TPM2;POSTN;MMP11,6,6,True
+antigen_presentation_program,CD74;HLA-DRA;HLA-DPA1;HLA-DPB1,CD74;HLA-DRA;HLA-DPA1;HLA-DPB1,4,4,True
+fibroblast_identity,DCN;LUM;COL1A1;COL1A2;PDGFRA,DCN;LUM;COL1A1;COL1A2;PDGFRA,5,5,True
+myeloid_identity,CD68;CSF1R;C1QA;C1QB;LST1,CD68;CSF1R;C1QA;C1QB;LST1,5,5,True
+myeloid_inflammatory_program,IL1B;TNF;CXCL8;S100A8;S100A9,IL1B;CXCL8;S100A8;S100A9,5,4,True
+myeloid_scavenger_program,CD163;MRC1;MSR1;C1QC,CD163;MRC1;MSR1;C1QC,4,4,True
+acinar_identity,PRSS1;CPA1;CPB1,PRSS1;CPA1;CPB1,3,3,True
+ductal_identity,KRT19;KRT8;KRT18;EPCAM,KRT8;KRT18;EPCAM,4,3,True
+malignant_associated_epithelial,S100P;CEACAM5;CEACAM6,,3,0,False
+endothelial_identity,PECAM1;VWF;EMCN,PECAM1;VWF;EMCN,3,3,True

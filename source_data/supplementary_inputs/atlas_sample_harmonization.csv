@@ -1,0 +1,318 @@
+dataset_id,sample_id,patient_id,disease_stage,condition,tissue_site,platform,cohort,n_spots_integration,treatment_status,preservation_method,atlas_role,dataset_notes,canonical_atlas_group,normal_subtype,include_in_primary_atlas,exclusion_reason,harmonization_notes,any_integration_qc_flag,integration_qc_flags,sensitivity_analysis_flag,inference_unit
+Elhossiny,Donor_19_SP,Donor_19,healthy,healthy,pancreas,Visium,,11627,Treatment-naive,FFPE,Normal_Adjacent_Primary_PDAC,Healthy donor normal + adjacent normal + primary PDAC,Normal,Healthy,True,,,False,,False,patient
+Elhossiny,Donor_20_SP,Donor_20,healthy,healthy,pancreas,Visium,,11712,Treatment-naive,FFPE,Normal_Adjacent_Primary_PDAC,Healthy donor normal + adjacent normal + primary PDAC,Normal,Healthy,True,,,False,,False,patient
+Elhossiny,Donor_21_SP,Donor_21,healthy,healthy,pancreas,Visium,,8760,Treatment-naive,FFPE,Normal_Adjacent_Primary_PDAC,Healthy donor normal + adjacent normal + primary PDAC,Normal,Healthy,True,,,False,,False,patient
+Elhossiny,Donor_22_SP,Donor_22,healthy,healthy,pancreas,Visium,,8426,Treatment-naive,FFPE,Normal_Adjacent_Primary_PDAC,Healthy donor normal + adjacent normal + primary PDAC,Normal,Healthy,True,,,False,,False,patient
+Elhossiny,Donor_23_SP1,Donor_23,healthy,healthy,pancreas,Visium,,12640,Treatment-naive,FFPE,Normal_Adjacent_Primary_PDAC,Healthy donor normal + adjacent normal + primary PDAC,Normal,Healthy,True,,,False,,False,patient
+Elhossiny,Donor_23_SP2,Donor_23,healthy,healthy,pancreas,Visium,,13477,Treatment-naive,FFPE,Normal_Adjacent_Primary_PDAC,Healthy donor normal + adjacent normal + primary PDAC,Normal,Healthy,True,,,False,,False,patient
+Elhossiny,Donor_24_SP,Donor_24,healthy,healthy,pancreas,Visium,,6517,Treatment-naive,FFPE,Normal_Adjacent_Primary_PDAC,Healthy donor normal + adjacent normal + primary PDAC,Normal,Healthy,True,,,False,,False,patient
+Elhossiny,Donor_25_SP,Donor_25,healthy,healthy,pancreas,Visium,,9355,Treatment-naive,FFPE,Normal_Adjacent_Primary_PDAC,Healthy donor normal + adjacent normal + primary PDAC,Normal,Healthy,True,,,False,,False,patient
+Elhossiny,Donor_3_SP,Donor_3,healthy,healthy,pancreas,Visium,,13492,Treatment-naive,FFPE,Normal_Adjacent_Primary_PDAC,Healthy donor normal + adjacent normal + primary PDAC,Normal,Healthy,True,,,False,,False,patient
+Elhossiny,Donor_4_SP,Donor_4,healthy,healthy,pancreas,Visium,,10928,Treatment-naive,FFPE,Normal_Adjacent_Primary_PDAC,Healthy donor normal + adjacent normal + primary PDAC,Normal,Healthy,True,,,False,,False,patient
+Elhossiny,Donor_9_SP,Donor_9,healthy,healthy,pancreas,Visium,,12135,Treatment-naive,FFPE,Normal_Adjacent_Primary_PDAC,Healthy donor normal + adjacent normal + primary PDAC,Normal,Healthy,True,,,False,,False,patient
+Elhossiny,Patient_21_SP,Patient_21,Resectable,PDAC,pancreas,Visium,,13133,Treatment-naive,FFPE,Normal_Adjacent_Primary_PDAC,Healthy donor normal + adjacent normal + primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+Elhossiny,Patient_22_SP_1, Patient_22,Borderline Resectable,PDAC,pancreas,Visium,,12759,Treatment-naive,FFPE,Normal_Adjacent_Primary_PDAC,Healthy donor normal + adjacent normal + primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+Elhossiny,Patient_22_SP_2,Patient_22,Borderline Resectable,PDAC,pancreas,Visium,,5044,Treatment-naive,FFPE,Normal_Adjacent_Primary_PDAC,Healthy donor normal + adjacent normal + primary PDAC,Primary_PDAC,,True,,,True,low_spot_count_relative,True,patient
+Elhossiny,Patient_23_SP,Patient_23,Borderline Resectable,PDAC,pancreas,Visium,,14332,Treatment-naive,FFPE,Normal_Adjacent_Primary_PDAC,Healthy donor normal + adjacent normal + primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+Elhossiny,Patient_24_SP,Patient_24,Resectable,PDAC,pancreas,Visium,,14292,Treatment-naive,FFPE,Normal_Adjacent_Primary_PDAC,Healthy donor normal + adjacent normal + primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+Elhossiny,Patient_25_SP,Patient_25,Borderline Resectable,Adjacent Normal,pancreas,Visium,,9678,Treatment-naive,FFPE,Normal_Adjacent_Primary_PDAC,Healthy donor normal + adjacent normal + primary PDAC,Normal,Adjacent,True,,,False,,False,patient
+Elhossiny,Patient_28_SP,Patient_28,Borderline Resectable,PDAC,pancreas,Visium,,13584,Treatment-naive,FFPE,Normal_Adjacent_Primary_PDAC,Healthy donor normal + adjacent normal + primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+Elhossiny,Patient_27_SP,Patient_27,Borderline Resectable,PDAC,pancreas,Visium,,14160,Treatment-naive,FFPE,Normal_Adjacent_Primary_PDAC,Healthy donor normal + adjacent normal + primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+Elhossiny,Patient_26_SP,Patient_26,Borderline Resectable,Adjacent Normal,pancreas,Visium,,12179,Treatment-naive,FFPE,Normal_Adjacent_Primary_PDAC,Healthy donor normal + adjacent normal + primary PDAC,Normal,Adjacent,True,,,False,,False,patient
+GSE229877,GSM7179596_TMA1_C2,,precursor,IPMN,pancreas,Visium,,367,Not reported,FFPE,Precursor_IPMN,Patient IDs unresolved; TMA regions; patient independence uncertain,IPMN,,True,,,False,,False,sample
+GSE229877,GSM7179596_TMA1_C3,,precursor,IPMN,pancreas,Visium,,431,Not reported,FFPE,Precursor_IPMN,Patient IDs unresolved; TMA regions; patient independence uncertain,IPMN,,True,,,False,,False,sample
+GSE229877,GSM7179596_TMA1_C4,,precursor,IPMN,pancreas,Visium,,345,Not reported,FFPE,Precursor_IPMN,Patient IDs unresolved; TMA regions; patient independence uncertain,IPMN,,True,,,False,,False,sample
+GSE229877,GSM7179597_TMA2_C1,,precursor,IPMN,pancreas,Visium,,474,Not reported,FFPE,Precursor_IPMN,Patient IDs unresolved; TMA regions; patient independence uncertain,IPMN,,True,,,False,,False,sample
+GSE229877,GSM7179597_TMA2_C2,,precursor,IPMN,pancreas,Visium,,309,Not reported,FFPE,Precursor_IPMN,Patient IDs unresolved; TMA regions; patient independence uncertain,IPMN,,True,,,False,,False,sample
+GSE229877,GSM7179597_TMA2_C3,,precursor,IPMN,pancreas,Visium,,487,Not reported,FFPE,Precursor_IPMN,Patient IDs unresolved; TMA regions; patient independence uncertain,IPMN,,True,,,False,,False,sample
+GSE229877,GSM7179597_TMA2_C4,,precursor,IPMN,pancreas,Visium,,397,Not reported,FFPE,Precursor_IPMN,Patient IDs unresolved; TMA regions; patient independence uncertain,IPMN,,True,,,False,,False,sample
+GSE229877,GSM7179598_TMA3_C5,,precursor,IPMN,pancreas,Visium,,83,Not reported,FFPE,Precursor_IPMN,Patient IDs unresolved; TMA regions; patient independence uncertain,IPMN,,True,,,True,low_mapping_genes_absolute;low_mapping_genes_relative;low_spot_count_relative,True,sample
+GSE229877,GSM7179599_TMA4_C5,,precursor,IPMN,pancreas,Visium,,441,Not reported,FFPE,Precursor_IPMN,Patient IDs unresolved; TMA regions; patient independence uncertain,IPMN,,True,,,False,,False,sample
+GSE233293,GSM7421780,,IPMN,precursor,pancreas,Visium,,686,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,IPMN plus associated PDAC,IPMN,,True,,,False,,False,sample
+GSE233293,GSM7421781,,IPMN,precursor,pancreas,Visium,,1361,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,IPMN plus associated PDAC,IPMN,,True,,,False,,False,sample
+GSE233293,GSM7421782,,IPMN,precursor,pancreas,Visium,,739,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,IPMN plus associated PDAC,IPMN,,True,,,False,,False,sample
+GSE233293,GSM7421784,,IPMN,precursor,pancreas,Visium,,690,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,IPMN plus associated PDAC,IPMN,,True,,,False,,False,sample
+GSE233293,GSM7421785,,IPMN,precursor,pancreas,Visium,,806,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,IPMN plus associated PDAC,IPMN,,True,,,False,,False,sample
+GSE233293,GSM7421786,,IPMN,precursor,pancreas,Visium,,465,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,IPMN plus associated PDAC,IPMN,,True,,,False,,False,sample
+GSE233293,GSM7421787,,IPMN,precursor,pancreas,Visium,,989,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,IPMN plus associated PDAC,IPMN,,True,,,False,,False,sample
+GSE233293,GSM7421788,,IPMN,precursor,pancreas,Visium,,475,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,IPMN plus associated PDAC,IPMN,,True,,,False,,False,sample
+GSE233293,GSM7421789,,IPMN,precursor,pancreas,Visium,,853,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,IPMN plus associated PDAC,IPMN,,True,,,False,,False,sample
+GSE233293,GSM7421790,,Primary_PDAC,tumor,pancreas,Visium,,1640,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,IPMN plus associated PDAC,Primary_PDAC,,True,,,False,,False,sample
+GSE233293,GSM7421791,,Primary_PDAC,tumor,pancreas,Visium,,839,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,IPMN plus associated PDAC,Primary_PDAC,,True,,,False,,False,sample
+GSE233293,GSM7421792,,Primary_PDAC,tumor,pancreas,Visium,,993,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,IPMN plus associated PDAC,Primary_PDAC,,True,,,False,,False,sample
+GSE254829,GSM8058242,,PanIN,low_grade,pancreas,Visium,test,2000,Not reported,FFPE,Precursor_PanIN,Patient IDs unresolved,PanIN,,True,,,False,,False,sample
+GSE254829,GSM8058243,,PanIN,high_grade,pancreas,Visium,test,2159,Not reported,FFPE,Precursor_PanIN,Patient IDs unresolved,PanIN,,True,,,False,,False,sample
+GSE254829,GSM8058244,,PanIN,low_grade,pancreas,Visium,test,2096,Not reported,FFPE,Precursor_PanIN,Patient IDs unresolved,PanIN,,True,,,False,,False,sample
+GSE254829,GSM8058245,,PanIN,high_grade,pancreas,Visium,test,2620,Not reported,FFPE,Precursor_PanIN,Patient IDs unresolved,PanIN,,True,,,False,,False,sample
+GSE254829,GSM8058246,,PanIN,low_grade,pancreas,Visium,test,2604,Not reported,FFPE,Precursor_PanIN,Patient IDs unresolved,PanIN,,True,,,False,,False,sample
+GSE254829,GSM8058247,,PanIN,high_grade,pancreas,Visium,test,1870,Not reported,FFPE,Precursor_PanIN,Patient IDs unresolved,PanIN,,True,,,False,,False,sample
+GSE254829,GSM8058248,,PanIN,high_grade,pancreas,Visium,test,2363,Not reported,FFPE,Precursor_PanIN,Patient IDs unresolved,PanIN,,True,,,False,,False,sample
+GSE254829,GSM8058249,,PanIN,low_grade,pancreas,Visium,validation,1813,Not reported,FFPE,Precursor_PanIN,Patient IDs unresolved,PanIN,,True,,,False,,False,sample
+GSE254829,GSM8058250,,PanIN,low_grade,pancreas,Visium,validation,2689,Not reported,FFPE,Precursor_PanIN,Patient IDs unresolved,PanIN,,True,,,False,,False,sample
+GSE254829,GSM8058251,,PanIN,low_grade,pancreas,Visium,validation,2864,Not reported,FFPE,Precursor_PanIN,Patient IDs unresolved,PanIN,,True,,,False,,False,sample
+GSE254829,GSM8058252,,PanIN,low_grade,pancreas,Visium,validation,2238,Not reported,FFPE,Precursor_PanIN,Patient IDs unresolved,PanIN,,True,,,False,,False,sample
+GSE254829,GSM8058253,,PanIN,low_grade,pancreas,Visium,validation,1450,Not reported,FFPE,Precursor_PanIN,Patient IDs unresolved,PanIN,,True,,,False,,False,sample
+GSE254829,GSM8058254,,PanIN,low_grade,pancreas,Visium,validation,1095,Not reported,FFPE,Precursor_PanIN,Patient IDs unresolved,PanIN,,True,,,True,low_mapping_genes_relative;low_spot_count_relative,True,sample
+GSE254829,GSM8058255,,PanIN,high_grade,pancreas,Visium,validation,2495,Not reported,FFPE,Precursor_PanIN,Patient IDs unresolved,PanIN,,True,,,False,,False,sample
+GSE264331,GSM8216244,Donor_1,,T2D,pancreas,Visium,,837,T2D treatment varies,Flash-frozen,Normal_T2D,Healthy/NGT and T2D,T2D,,True,,,False,,False,patient
+GSE264331,GSM8216245,Donor_1,,T2D,pancreas,Visium,,992,T2D treatment varies,Flash-frozen,Normal_T2D,Healthy/NGT and T2D,T2D,,True,,,False,,False,patient
+GSE264331,GSM8216246,Donor_4,,normal,pancreas,Visium,,1702,T2D treatment varies,Flash-frozen,Normal_T2D,Healthy/NGT and T2D,Normal,Healthy,True,,,False,,False,patient
+GSE264331,GSM8216247,Donor_4,,normal,pancreas,Visium,,1720,T2D treatment varies,Flash-frozen,Normal_T2D,Healthy/NGT and T2D,Normal,Healthy,True,,,False,,False,patient
+GSE264331,GSM8216248,Donor_4,,normal,pancreas,Visium,,1408,T2D treatment varies,Flash-frozen,Normal_T2D,Healthy/NGT and T2D,Normal,Healthy,True,,,False,,False,patient
+GSE264331,GSM8216249,Donor_4,,normal,pancreas,Visium,,1435,T2D treatment varies,Flash-frozen,Normal_T2D,Healthy/NGT and T2D,Normal,Healthy,True,,,False,,False,patient
+GSE264331,GSM8216250,Donor_1,,T2D,pancreas,Visium,,938,T2D treatment varies,Flash-frozen,Normal_T2D,Healthy/NGT and T2D,T2D,,True,,,False,,False,patient
+GSE264331,GSM8216251,Donor_1,,T2D,pancreas,Visium,,1050,T2D treatment varies,Flash-frozen,Normal_T2D,Healthy/NGT and T2D,T2D,,True,,,False,,False,patient
+GSE264331,GSM8216252,Donor_2,,T2D,pancreas,Visium,,699,T2D treatment varies,Flash-frozen,Normal_T2D,Healthy/NGT and T2D,T2D,,True,,,True,low_spot_count_relative,True,patient
+GSE264331,GSM8216253,Donor_2,,T2D,pancreas,Visium,,717,T2D treatment varies,Flash-frozen,Normal_T2D,Healthy/NGT and T2D,T2D,,True,,,True,low_spot_count_relative,True,patient
+GSE264331,GSM8216254,Donor_5,,normal,pancreas,Visium,,1681,T2D treatment varies,Flash-frozen,Normal_T2D,Healthy/NGT and T2D,Normal,Healthy,True,,,False,,False,patient
+GSE264331,GSM8216255,Donor_5,,normal,pancreas,Visium,,1562,T2D treatment varies,Flash-frozen,Normal_T2D,Healthy/NGT and T2D,Normal,Healthy,True,,,False,,False,patient
+GSE264331,GSM8216256,Donor_6,,normal,pancreas,Visium,,2158,T2D treatment varies,Flash-frozen,Normal_T2D,Healthy/NGT and T2D,Normal,Healthy,True,,,False,,False,patient
+GSE264331,GSM8216257,Donor_6,,normal,pancreas,Visium,,1924,T2D treatment varies,Flash-frozen,Normal_T2D,Healthy/NGT and T2D,Normal,Healthy,True,,,False,,False,patient
+GSE264331,GSM8216258,Donor_3,,T2D,pancreas,Visium,,2280,T2D treatment varies,Flash-frozen,Normal_T2D,Healthy/NGT and T2D,T2D,,True,,,False,,False,patient
+GSE264331,GSM8216259,Donor_3,,T2D,pancreas,Visium,,2242,T2D treatment varies,Flash-frozen,Normal_T2D,Healthy/NGT and T2D,T2D,,True,,,False,,False,patient
+GSE272362,IU_PDA_HM9,PT_9,Metastasis,tumor,liver,Visium,,1068,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Metastasis,,True,,,True,low_spot_count_relative,True,patient
+GSE272362,IU_PDA_HM10,PT_10,Metastasis,tumor,liver,Visium,,1692,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Metastasis,,True,,,False,,False,patient
+GSE272362,IU_PDA_HM11,PT_11,Metastasis,tumor,liver,Visium,,3885,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Metastasis,,True,,,False,,False,patient
+GSE272362,IU_PDA_HM12,PT_12,Metastasis,tumor,liver,Visium,,2958,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Metastasis,,True,,,False,,False,patient
+GSE272362,IU_PDA_HM13,PT_13,Metastasis,tumor,liver,Visium,,1145,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Metastasis,,True,,,True,low_spot_count_relative,True,patient
+GSE272362,IU_PDA_HM2,PT_2,Metastasis,tumor,liver,Visium,,2241,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Metastasis,,True,,,False,,False,patient
+GSE272362,IU_PDA_HM3,PT_3,Metastasis,tumor,liver,Visium,,1148,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Metastasis,,True,,,True,low_spot_count_relative,True,patient
+GSE272362,IU_PDA_HM4,PT_4,Metastasis,tumor,liver,Visium,,1564,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Metastasis,,True,,,False,,False,patient
+GSE272362,IU_PDA_HM5,PT_5,Metastasis,tumor,liver,Visium,,3022,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Metastasis,,True,,,False,,False,patient
+GSE272362,IU_PDA_HM6,PT_6,Metastasis,tumor,liver,Visium,,913,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Metastasis,,True,,,True,low_spot_count_relative,True,patient
+GSE272362,IU_PDA_HM8,PT_8,Metastasis,tumor,liver,Visium,,3734,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Metastasis,,True,,,False,,False,patient
+GSE272362,IU_PDA_HM2_2,PT_2,Metastasis,tumor,liver,Visium,,947,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Metastasis,,True,,,True,low_spot_count_relative,True,patient
+GSE272362,IU_PDA_LNM10,PT_10,Metastasis,tumor,lymph_node,Visium,,4127,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Metastasis,,True,,,False,,False,patient
+GSE272362,IU_PDA_LNM12,PT_12,Metastasis,tumor,lymph_node,Visium,,3064,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Metastasis,,True,,,False,,False,patient
+GSE272362,IU_PDA_LNM6,PT_6,Metastasis,tumor,lymph_node,Visium,,3735,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Metastasis,,True,,,False,,False,patient
+GSE272362,IU_PDA_LNM7,PT_7,Metastasis,tumor,lymph_node,Visium,,3169,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Metastasis,,True,,,False,,False,patient
+GSE272362,IU_PDA_LNM8,PT_8,Metastasis,tumor,lymph_node,Visium,,3281,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Metastasis,,True,,,False,,False,patient
+GSE272362,IU_PDA_NP10,PT_10,Normal,normal,pancreas,Visium,,2947,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Normal,Healthy,True,,,False,,False,patient
+GSE272362,IU_PDA_NP11,PT_11,Normal,normal,pancreas,Visium,,3849,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Normal,Healthy,True,,,False,,False,patient
+GSE272362,IU_PDA_NP2,PT_2,Normal,normal,pancreas,Visium,,2995,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Normal,Healthy,True,,,False,,False,patient
+GSE272362,IU_PDA_T1,PT_1,Primary_PDAC,tumor,pancreas,Visium,,2812,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Primary_PDAC,,True,,,False,,False,patient
+GSE272362,IU_PDA_T9,PT_9,Primary_PDAC,tumor,pancreas,Visium,,3512,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Primary_PDAC,,True,,,False,,False,patient
+GSE272362,IU_PDA_T10,PT_10,Primary_PDAC,tumor,pancreas,Visium,,2349,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Primary_PDAC,,True,,,False,,False,patient
+GSE272362,IU_PDA_T11,PT_11,Primary_PDAC,tumor,pancreas,Visium,,2594,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Primary_PDAC,,True,,,False,,False,patient
+GSE272362,IU_PDA_T12,PT_12,Primary_PDAC,tumor,pancreas,Visium,,3633,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Primary_PDAC,,True,,,False,,False,patient
+GSE272362,IU_PDA_T2,PT_2,Primary_PDAC,tumor,pancreas,Visium,,3902,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Primary_PDAC,,True,,,False,,False,patient
+GSE272362,IU_PDA_T3,PT_3,Primary_PDAC,tumor,pancreas,Visium,,4206,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Primary_PDAC,,True,,,False,,False,patient
+GSE272362,IU_PDA_T4,PT_4,Primary_PDAC,tumor,pancreas,Visium,,3538,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Primary_PDAC,,True,,,False,,False,patient
+GSE272362,IU_PDA_T6,PT_6,Primary_PDAC,tumor,pancreas,Visium,,3198,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Primary_PDAC,,True,,,False,,False,patient
+GSE272362,IU_PDA_T8,PT_8,Primary_PDAC,tumor,pancreas,Visium,,3435,Not reported,FFPE,Normal_Primary_PDAC_Metastasis,Normal primary PDAC and metastases,Primary_PDAC,,True,,,False,,False,patient
+GSE274103,GSM8443449,PDAC-p1,Primary_PDAC,tumor,pancreas,Visium,GSE274103,4804,Treatment-naive,FFPE,Primary_PDAC,Treatment-naive primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE274103,GSM8443450,PDAC-p2,Primary_PDAC,tumor,pancreas,Visium,GSE274103,4357,Treatment-naive,FFPE,Primary_PDAC,Treatment-naive primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE274103,GSM8443451,PDAC-p3,Primary_PDAC,tumor,pancreas,Visium,GSE274103,4031,Treatment-naive,FFPE,Primary_PDAC,Treatment-naive primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE274103,GSM8443452,PDAC-p4,Primary_PDAC,tumor,pancreas,Visium,GSE274103,4911,Treatment-naive,FFPE,Primary_PDAC,Treatment-naive primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE274103,GSM8443453,PDAC-p5,Primary_PDAC,tumor,pancreas,Visium,GSE274103,4910,Treatment-naive,FFPE,Primary_PDAC,Treatment-naive primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE274557,GSM8452847,Pt-1,Primary_PDAC,tumor,pancreas,Visium,,2675,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Primary_PDAC,,True,,,False,,False,patient
+GSE274557,GSM8452849,Pt-1,Metastasis,tumor,peritoneum,Visium,,2997,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452850,Pt-2,Primary_PDAC,tumor,pancreas,Visium,,2637,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Primary_PDAC,,True,,,False,,False,patient
+GSE274557,GSM8452851,Pt-2,Metastasis,tumor,lung,Visium,,2859,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452852,Pt-2,Metastasis,tumor,peritoneum,Visium,,2298,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452853,Pt-3,Primary_PDAC,tumor,pancreas,Visium,,2994,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Primary_PDAC,,True,,,False,,False,patient
+GSE274557,GSM8452854,Pt-3,Metastasis,tumor,liver,Visium,,2249,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452855,Pt-3,Metastasis,tumor,peritoneum,Visium,,2485,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452856,Pt-4,Primary_PDAC,tumor,pancreas,Visium,,2929,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Primary_PDAC,,True,,,False,,False,patient
+GSE274557,GSM8452857,Pt-4,Metastasis,tumor,liver,Visium,,2747,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452858,Pt-4,Metastasis,tumor,lung,Visium,,2606,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452859,Pt-4,Metastasis,tumor,peritoneum,Visium,,3433,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452860,Pt-5,Primary_PDAC,tumor,pancreas,Visium,,2894,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Primary_PDAC,,True,,,False,,False,patient
+GSE274557,GSM8452861,Pt-5,Metastasis,tumor,liver,Visium,,2769,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452862,Pt-5,Metastasis,tumor,liver,Visium,,2396,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452863,Pt-6,Primary_PDAC,tumor,pancreas,Visium,,1685,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Primary_PDAC,,True,,,False,,False,patient
+GSE274557,GSM8452864,Pt-6,Metastasis,tumor,liver,Visium,,2223,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452865,Pt-6,Metastasis,tumor,peritoneum,Visium,,2171,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452866,Pt-6,Metastasis,tumor,peritoneum,Visium,,1872,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452867,Pt-7,Primary_PDAC,tumor,pancreas,Visium,,3853,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Primary_PDAC,,True,,,False,,False,patient
+GSE274557,GSM8452868,Pt-7,Metastasis,tumor,liver,Visium,,3368,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452869,Pt-7,Metastasis,tumor,liver,Visium,,2489,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452870,Pt-7,Metastasis,tumor,peritoneum,Visium,,3129,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452871,Pt-8,Primary_PDAC,tumor,pancreas,Visium,,3911,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Primary_PDAC,,True,,,False,,False,patient
+GSE274557,GSM8452872,Pt-8,Metastasis,tumor,liver,Visium,,2525,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452873,Pt-8,Metastasis,tumor,liver,Visium,,2884,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452874,Pt-8,Metastasis,tumor,peritoneum,Visium,,2254,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452875,Pt-9,Primary_PDAC,tumor,pancreas,Visium,,2994,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Primary_PDAC,,True,,,False,,False,patient
+GSE274557,GSM8452876,Pt-9,Metastasis,tumor,liver,Visium,,2679,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452877,Pt-9,Metastasis,tumor,liver,Visium,,2093,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452878,Pt-9,Metastasis,tumor,peritoneum,Visium,,1734,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452879,Pt-10,Primary_PDAC,tumor,pancreas,Visium,,1590,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Primary_PDAC,,True,,,False,,False,patient
+GSE274557,GSM8452880,Pt-10,Metastasis,tumor,liver,Visium,,2286,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452881,Pt-10,Metastasis,tumor,lung,Visium,,1764,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452882,Pt-10,Metastasis,tumor,peritoneum,Visium,,1686,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452883,Pt-11,Primary_PDAC,tumor,pancreas,Visium,,3502,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Primary_PDAC,,True,,,False,,False,patient
+GSE274557,GSM8452884,Pt-11,Metastasis,tumor,liver,Visium,,2717,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452885,Pt-11,Metastasis,tumor,lung,Visium,,2576,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452886,Pt-11,Metastasis,tumor,peritoneum,Visium,,2697,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452887,Pt-12,Primary_PDAC,tumor,pancreas,Visium,,2510,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Primary_PDAC,,True,,,False,,False,patient
+GSE274557,GSM8452888,Pt-12,Metastasis,tumor,liver,Visium,,2108,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452889,Pt-12,Metastasis,tumor,lung,Visium,,3294,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452890,Pt-12,Metastasis,tumor,peritoneum,Visium,,2656,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452891,Pt-13,Primary_PDAC,tumor,pancreas,Visium,,3055,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Primary_PDAC,,True,,,False,,False,patient
+GSE274557,GSM8452892,Pt-13,Metastasis,tumor,liver,Visium,,2518,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452893,Pt-13,Metastasis,tumor,lung,Visium,,2568,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452894,Pt-13,Metastasis,tumor,peritoneum,Visium,,2157,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8452895,Pt-13,Metastasis,tumor,peritoneum,Visium,,2876,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Metastasis,,True,,,False,,False,patient
+GSE274557,GSM8714177,Pt-3,Primary_PDAC,tumor,pancreas,Visium,,439,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Primary_PDAC,,True,,,True,low_spot_count_relative,True,patient
+GSE274557,GSM8714178,Pt-6,Primary_PDAC,tumor,pancreas,Visium,,527,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Primary_PDAC,,True,,,True,low_mapping_genes_relative;low_spot_count_relative,True,patient
+GSE274557,GSM8714179,Pt-6,Primary_PDAC,tumor,pancreas,Visium,,1650,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Primary_PDAC,,True,,,False,,False,patient
+GSE274557,GSM8714180,Pt-8,Primary_PDAC,tumor,pancreas,Visium,,1064,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Primary_PDAC,,True,,,True,low_spot_count_relative,True,patient
+GSE274557,GSM8714181,Pt-13,Primary_PDAC,tumor,pancreas,Visium,,292,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Primary_PDAC,,True,,,True,low_mapping_genes_relative;low_spot_count_relative,True,patient
+GSE274557,GSM8714182,Pt-13,Primary_PDAC,tumor,pancreas,Visium,,1641,Treatment-refractory / previously treated,Mixed,Primary_PDAC_Metastasis,Autopsy cohort,Primary_PDAC,,True,,,False,,False,patient
+GSE278687,GSM8552940,PA01,Primary_PDAC,tumor,pancreas,Visium,,4337,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,False,,False,patient
+GSE278687,GSM8552941,PA02,Primary_PDAC,tumor,pancreas,Visium,,1274,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,True,low_spot_count_relative,True,patient
+GSE278687,GSM8552942,PA03,Primary_PDAC,tumor,pancreas,Visium,,3254,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,False,,False,patient
+GSE278687,GSM8552943,PA04,Primary_PDAC,tumor,pancreas,Visium,,2272,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,False,,False,patient
+GSE278687,GSM8552944,PA04,Primary_PDAC,tumor,pancreas,Visium,,3083,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,False,,False,patient
+GSE278687,GSM8552945,PA05,Primary_PDAC,tumor,pancreas,Visium,,2238,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,False,,False,patient
+GSE278687,GSM8552946,PA05,Primary_PDAC,tumor,pancreas,Visium,,4986,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,False,,False,patient
+GSE278687,GSM8552947,PA06,Primary_PDAC,tumor,pancreas,Visium,,2579,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,False,,False,patient
+GSE278687,GSM8552948,PA08,Primary_PDAC,tumor,pancreas,Visium,,2531,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,False,,False,patient
+GSE278687,GSM8552949,PA11,Primary_PDAC,tumor,pancreas,Visium,,1731,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,True,low_spot_count_relative,True,patient
+GSE278687,GSM8552950,PA11,Primary_PDAC,tumor,pancreas,Visium,,4987,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,False,,False,patient
+GSE278687,GSM8552951,PA12,Primary_PDAC,tumor,pancreas,Visium,,4853,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,False,,False,patient
+GSE278687,GSM8552952,PA21,Primary_PDAC,tumor,pancreas,Visium,,4322,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,False,,False,patient
+GSE278687,GSM8552953,PA22,Primary_PDAC,tumor,pancreas,Visium,,4318,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,False,,False,patient
+GSE278687,GSM8552954,PA24,Primary_PDAC,tumor,pancreas,Visium,,4647,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,False,,False,patient
+GSE278687,GSM8552955,PA29,Primary_PDAC,tumor,pancreas,Visium,,4786,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,False,,False,patient
+GSE278687,GSM8552956,PA40,Primary_PDAC,tumor,pancreas,Visium,,4850,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,False,,False,patient
+GSE278687,GSM8552957,PA47,Primary_PDAC,tumor,pancreas,Visium,,3990,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,False,,False,patient
+GSE278687,GSM8552958,PA72,Primary_PDAC,tumor,pancreas,Visium,,4978,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,False,,False,patient
+GSE278687,GSM8552959,PA85,Primary_PDAC,tumor,pancreas,Visium,,4821,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,False,,False,patient
+GSE278687,GSM8552960,PA98,Primary_PDAC,tumor,pancreas,Visium,,4980,Not reported,Mixed,Primary_PDAC_Neural_Invasion,Mixed preservation/platform context,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641003,C1_D10,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3147,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641004,C1_D10,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3809,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641005,C1_D11,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3535,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641006,C1_D11,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3663,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641007,C1_D12,Primary_PDAC,tumor,pancreas,Visium,GSE282302,4355,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641008,C1_D12,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3701,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641009,C1_D13,Primary_PDAC,tumor,pancreas,Visium,GSE282302,4104,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641010,C1_D13,Primary_PDAC,tumor,pancreas,Visium,GSE282302,4647,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641011,C1_D14,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3822,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641012,C1_D14,Primary_PDAC,tumor,pancreas,Visium,GSE282302,4261,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641013,C1_D14,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3341,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641014,C1_D1,Primary_PDAC,tumor,pancreas,Visium,GSE282302,1848,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641015,C1_D2,Primary_PDAC,tumor,pancreas,Visium,GSE282302,1957,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641016,C1_D3,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2104,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641017,C1_D4,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2979,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641018,C1_D5,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3110,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641019,C1_D6,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3238,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641020,C1_D7,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3923,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641021,C1_D8,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3317,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641022,C1_D8,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3472,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641023,C1_D9,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3574,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641024,C1_D9,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3137,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641025,C2_D1,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2380,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641026,C2_D10,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3898,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641027,C2_D10,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3756,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641028,C2_D10,Primary_PDAC,tumor,pancreas,Visium,GSE282302,4086,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641029,C2_D10,Primary_PDAC,tumor,pancreas,Visium,GSE282302,4305,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641030,C2_D11,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2572,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641031,C2_D11,Primary_PDAC,tumor,pancreas,Visium,GSE282302,1854,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641032,C2_D11,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3350,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641033,C2_D11,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3006,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641034,C2_D11,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2508,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641035,C2_D11,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2415,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641036,C2_D11,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2250,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641037,C2_D11,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2243,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641038,C2_D12,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2153,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641039,C2_D13,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3028,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641040,C2_D2,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3058,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641041,C2_D3,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3324,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641042,C2_D4,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3704,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641043,C2_D5,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2203,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641044,C2_D5,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3418,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641045,C2_D6,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3622,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641046,C2_D6,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3733,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641047,C2_D7,Primary_PDAC,tumor,pancreas,Visium,GSE282302,4207,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641048,C2_D7,Primary_PDAC,tumor,pancreas,Visium,GSE282302,4154,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641049,C2_D8,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2533,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641050,C2_D8,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2475,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641051,C2_D8,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2769,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641052,C2_D8,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2679,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641053,C2_D9,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2303,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641054,C2_D9,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2395,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641055,C2_D9,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2302,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641056,C2_D9,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2247,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641057,C2_D9,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2342,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641058,C2_D9,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2374,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641075,C3_D1,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2781,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641076,C3_D1,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2470,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641077,C3_D1,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2559,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641078,C3_D1,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2638,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641059,C3_D10,Primary_PDAC,tumor,pancreas,Visium,GSE282302,4253,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641060,C3_D10,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3523,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641061,C3_D10,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3222,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641062,C3_D10,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3568,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641063,C3_D11,Primary_PDAC,tumor,pancreas,Visium,GSE282302,4417,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641064,C3_D11,Primary_PDAC,tumor,pancreas,Visium,GSE282302,4286,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641065,C3_D11,Primary_PDAC,tumor,pancreas,Visium,GSE282302,4267,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641066,C3_D11,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3775,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641067,C3_D12,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3337,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641068,C3_D12,Primary_PDAC,tumor,pancreas,Visium,GSE282302,4111,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641069,C3_D12,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3240,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641070,C3_D12,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3275,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641071,C3_D12,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3498,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641072,C3_D12,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2588,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641073,C3_D12,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3477,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641074,C3_D12,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2689,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641079,C3_D2,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3086,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641080,C3_D2,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2671,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641081,C3_D2,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3089,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641082,C3_D2,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3364,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641083,C3_D3,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3340,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641084,C3_D3,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3176,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641085,C3_D3,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3857,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641086,C3_D3,Primary_PDAC,tumor,pancreas,Visium,GSE282302,1940,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641087,C3_D4,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2926,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641088,C3_D4,Primary_PDAC,tumor,pancreas,Visium,GSE282302,4042,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641089,C3_D4,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2362,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641090,C3_D4,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3894,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641091,C3_D5,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3577,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641092,C3_D5,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3036,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641093,C3_D5,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3091,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641094,C3_D5,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3347,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641095,C3_D6,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3447,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641096,C3_D6,Primary_PDAC,tumor,pancreas,Visium,GSE282302,4198,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641097,C3_D6,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3332,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641098,C3_D6,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2619,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641099,C3_D7,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2704,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641100,C3_D7,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3133,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641101,C3_D7,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3649,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641102,C3_D7,Primary_PDAC,tumor,pancreas,Visium,GSE282302,4137,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641103,C3_D8,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3840,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641104,C3_D8,Primary_PDAC,tumor,pancreas,Visium,GSE282302,4555,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641105,C3_D8,Primary_PDAC,tumor,pancreas,Visium,GSE282302,4398,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641106,C3_D8,Primary_PDAC,tumor,pancreas,Visium,GSE282302,2834,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641107,C3_D9,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3571,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641108,C3_D9,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3987,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641109,C3_D9,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3156,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE282302,GSM8641110,C3_D9,Primary_PDAC,tumor,pancreas,Visium,GSE282302,3064,post_neoadjuvant,FFPE,Primary_PDAC_Treated,Keep separate from untreated primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE294669,GSM8915488,patient_1,,chronic_pancreatitis,pancreas,Visium,,2567,Treatment-naive,FFPE,Mixed_CP_PanIN_PDAC,Adjacent normal CP PanIN and primary PDAC,CP,,True,,,False,,False,patient
+GSE294669,GSM8915489,patient_1,,adjacent,pancreas,Visium,,1645,Treatment-naive,FFPE,Mixed_CP_PanIN_PDAC,Adjacent normal CP PanIN and primary PDAC,Normal,Adjacent,True,,,False,,False,patient
+GSE294669,GSM8915490,patient_1,,PanIN,pancreas,Visium,,1873,Treatment-naive,FFPE,Mixed_CP_PanIN_PDAC,Adjacent normal CP PanIN and primary PDAC,PanIN,,True,,,False,,False,patient
+GSE294669,GSM8915491,patient_1,,primary,pancreas,Visium,,2822,Treatment-naive,FFPE,Mixed_CP_PanIN_PDAC,Adjacent normal CP PanIN and primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE294669,GSM8915492,patient_2,,adjacent,pancreas,Visium,,2551,Treatment-naive,FFPE,Mixed_CP_PanIN_PDAC,Adjacent normal CP PanIN and primary PDAC,Normal,Adjacent,True,,,False,,False,patient
+GSE294669,GSM8915493,patient_2,,primary,pancreas,Visium,,1901,Treatment-naive,FFPE,Mixed_CP_PanIN_PDAC,Adjacent normal CP PanIN and primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE294669,GSM8915494,patient_3,,chronic_pancreatitis,pancreas,Visium,,2791,Treatment-naive,FFPE,Mixed_CP_PanIN_PDAC,Adjacent normal CP PanIN and primary PDAC,CP,,True,,,False,,False,patient
+GSE294669,GSM8915495,patient_3,,adjacent,pancreas,Visium,,2138,Treatment-naive,FFPE,Mixed_CP_PanIN_PDAC,Adjacent normal CP PanIN and primary PDAC,Normal,Adjacent,True,,,False,,False,patient
+GSE294669,GSM8915496,patient_3,,primary,pancreas,Visium,,3088,Treatment-naive,FFPE,Mixed_CP_PanIN_PDAC,Adjacent normal CP PanIN and primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE294669,GSM8915498,patient_4,,chronic_pancreatitis,pancreas,Visium,,2397,Treatment-naive,FFPE,Mixed_CP_PanIN_PDAC,Adjacent normal CP PanIN and primary PDAC,CP,,True,,,False,,False,patient
+GSE294669,GSM8915499,patient_5,,adjacent,pancreas,Visium,,2857,Treatment-naive,FFPE,Mixed_CP_PanIN_PDAC,Adjacent normal CP PanIN and primary PDAC,Normal,Adjacent,True,,,False,,False,patient
+GSE294669,GSM8915500,patient_5,,primary,pancreas,Visium,,3009,Treatment-naive,FFPE,Mixed_CP_PanIN_PDAC,Adjacent normal CP PanIN and primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE327056,GSM9647219,GSE327056_PDAC_01,Primary_PDAC,adjacent_tumor,pancreas,Visium,GSE327056,4688,Not reported,Fresh-frozen,Normal_Primary_PDAC,Normal plus primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE327056,GSM9647220,GSE327056_PDAC_01,Primary_PDAC,tumor,pancreas,Visium,GSE327056,3937,Not reported,Fresh-frozen,Normal_Primary_PDAC,Normal plus primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE327056,GSM9647221,GSE327056_PDAC_01,Primary_PDAC,tumor_stroma,pancreas,Visium,GSE327056,4354,Not reported,Fresh-frozen,Normal_Primary_PDAC,Normal plus primary PDAC,Primary_PDAC,,True,,,False,,False,patient
+GSE327056,GSM9647222,GSE327056_DONOR_01,Normal,normal,pancreas,Visium,GSE327056,3566,Not reported,Fresh-frozen,Normal_Primary_PDAC,Normal plus primary PDAC,Normal,Healthy,True,,,False,,False,patient
+syn61831984,STPDAC11,STPDAC1,Primary_PDAC,tumor,pancreas,Visium,syn61831984,4009,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,Stanford IPMN/PDAC cohort,Primary_PDAC,,True,,,False,,False,patient
+syn61831984,STPDAC12,STPDAC1,Primary_PDAC,tumor,pancreas,Visium,syn61831984,4040,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,Stanford IPMN/PDAC cohort,Primary_PDAC,,True,,,False,,False,patient
+syn61831984,STPDAC13,STPDAC1,Primary_PDAC,tumor,pancreas,Visium,syn61831984,4116,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,Stanford IPMN/PDAC cohort,Primary_PDAC,,True,,,False,,False,patient
+syn61831984,STPDAC14,STPDAC1,Primary_PDAC,tumor,pancreas,Visium,syn61831984,2272,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,Stanford IPMN/PDAC cohort,Primary_PDAC,,True,,,False,,False,patient
+syn61831984,STIPMN11,STIPMN1,IPMN,precursor,pancreas,Visium,syn61831984,4271,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,Stanford IPMN/PDAC cohort,IPMN,,True,,,False,,False,patient
+syn61831984,STIPMN12,STIPMN1,IPMN,precursor,pancreas,Visium,syn61831984,2031,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,Stanford IPMN/PDAC cohort,IPMN,,True,,,False,,False,patient
+syn61831984,STIPMN21,STIPMN2,IPMN,precursor,pancreas,Visium,syn61831984,3805,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,Stanford IPMN/PDAC cohort,IPMN,,True,,,False,,False,patient
+syn61831984,STIPMN22,STIPMN2,IPMN,precursor,pancreas,Visium,syn61831984,3924,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,Stanford IPMN/PDAC cohort,IPMN,,True,,,False,,False,patient
+syn61831984,STIPMN31,STIPMN3,IPMN,precursor,pancreas,Visium,syn61831984,3985,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,Stanford IPMN/PDAC cohort,IPMN,,True,,,False,,False,patient
+syn61831984,STIPMN32,STIPMN3,IPMN,precursor,pancreas,Visium,syn61831984,3045,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,Stanford IPMN/PDAC cohort,IPMN,,True,,,False,,False,patient
+syn61831984,STIPMN33,STIPMN3,IPMN,precursor,pancreas,Visium,syn61831984,4001,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,Stanford IPMN/PDAC cohort,IPMN,,True,,,False,,False,patient
+syn61831984,STIPMN34,STIPMN3,IPMN,precursor,pancreas,Visium,syn61831984,3010,Not reported,FFPE,Precursor_IPMN_Primary_PDAC,Stanford IPMN/PDAC cohort,IPMN,,True,,,False,,False,patient

@@ -1,0 +1,24 @@
+{
+  "sections": 317,
+  "units": 187,
+  "patient_units": 159,
+  "sample_units": 28,
+  "audit_overlap": 153,
+  "accession_reconciliations": 6,
+  "parameter_records": 309,
+  "config_only": 8,
+  "missing_mapping_genes": 157,
+  "epoch_counts": {
+    "30000": 289,
+    "20000": 14,
+    "2000": 14
+  },
+  "n_cells_counts": {
+    "30": 297,
+    "18": 20
+  },
+  "figure4_sign_tests": 45,
+  "median_summaries": 26,
+  "full_directions": 246,
+  "signature_sha256": "6c565a44cae9a7c37b02ee27fc9816f8a49e3507266785d74e264838af8077b2"
+}

@@ -1,0 +1,39 @@
+{
+  "status": "PROVISIONAL_REVIEW_REQUIRED_NO_CELL_LABEL_TRANSFER",
+  "raw_section": "PanIN1144",
+  "reference_sha256": "491f9f0d503561d7739ffb3646c4ce24deb6fa47614a203c3645d59d3046fcae",
+  "landmark_sha256": "3897928e0eac83a1ce0efdc7b054159302fee7be27d34b2a093acbdc6a2d1656",
+  "n_landmarks": 7,
+  "affine_figure_xy1_to_xenium_xy": [
+    [
+      0.05410852223877967,
+      1.7703878271705513
+    ],
+    [
+      -1.9118628890913207,
+      -0.15820546729844587
+    ],
+    [
+      4856.548404735006,
+      2213.7647000760917
+    ]
+  ],
+  "landmark_rmse_um": 15.98544284425588,
+  "max_residual_um": 21.36610861031343,
+  "loo_median_error_um": 28.2046876395685,
+  "loo_max_error_um": 73.14842227369347,
+  "native_pixel_size_um": 0.2125,
+  "pyramid_pixel_size_um": [
+    1.7001054067460317,
+    1.7003866649337145
+  ],
+  "n_crop_cells": 8085,
+  "n_projected_inside_reference": 6726,
+  "n_sampled_nuclear_boundaries": 350,
+  "limitations": [
+    "Landmarks were manually approximated from a screenshot and diagnostic plot; residuals are not independent accuracy estimates.",
+    "Published figure is low resolution and shows plotted cell labels, not registered H&E.",
+    "No cell labels, tissue area, or density comparisons are produced.",
+    "Nominal DAPI registration requires visual review of nuclear outlines."
+  ]
+}

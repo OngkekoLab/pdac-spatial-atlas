@@ -1,0 +1,12 @@
+cohort,patient,sample_id,n_normal,n_panin,n_normal_connected,n_panin_connected,eligible_10
+Bell test,Bell_P01,GSM8058242,17,15,17,15,True
+Bell test,Bell_P01,GSM8058243,4,20,4,20,False
+Bell test,Bell_P02,GSM8058244,44,3,44,3,False
+Bell test,Bell_P02,GSM8058245,117,64,117,64,True
+Bell test,Bell_P03,GSM8058246,9,48,9,48,False
+Bell test,Bell_P03,GSM8058247,96,26,96,26,True
+Bell test,Bell_P04,GSM8058248,66,78,66,77,True
+Elhossiny discovery,Donor_3,Donor_3_SP,286,94,286,94,True
+Elhossiny discovery,Donor_4,Donor_4_SP,134,123,134,123,True
+Elhossiny discovery,Donor_19,Donor_19_SP,144,176,144,176,True
+Elhossiny discovery,Donor_9,Donor_9_SP,305,202,304,202,True
